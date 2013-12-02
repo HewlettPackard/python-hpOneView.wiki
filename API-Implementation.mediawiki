@@ -328,10 +328,10 @@
 | N/A
 |- 
 | Device Read Community String
-| Yes
+| Done
 | <br />
-| <strong>No</strong>
-| <strong>No</strong>
+| Yes
+| Yes
 | N/A
 | No
 |- 
