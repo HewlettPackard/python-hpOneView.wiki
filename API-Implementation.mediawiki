@@ -288,10 +288,10 @@
 | <br />
 |- 
 | Licenses
-| Yes (not supported in DCS today)(some are scripting config from bare metal)
+| Done
 | <br />
-| No
-| <strong>No</strong>
+| Yes
+| Yes
 | N/A
 | N/A
 |- 
