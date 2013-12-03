@@ -16,12 +16,12 @@
 | <br />
 |- 
 | Alerts
-| Yes
+| Done
 | <br />
 | Yes
 | N/A
-| Yes (for clear?)
-| <strong>No</strong> (for assign &amp; clear?)
+| Yes (Delete from database)
+| Yes (for assign &amp; clear)
 |- 
 | Tasks
 | Yes
