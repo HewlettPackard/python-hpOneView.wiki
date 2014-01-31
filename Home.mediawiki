@@ -1,5 +1,8 @@
 Welcome to the python-hpOneView wiki!
 
+The public mailing list is here:
+[https://groups.google.com/forum/#!forum/hp-oneview-python]
+
 Current implementation status can be found at [[API Implementation]]
 
 Current todo list can be found at [[todo]]
