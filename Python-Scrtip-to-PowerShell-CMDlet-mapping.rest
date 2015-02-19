@@ -1,254 +1,296 @@
 +---------------------------------------+---------------------------------------+
 | **Python Script**                     |        **PowerShell CMDLet**          |
 +=======================================+=======================================+
-|add-SPP.py				|Add-HPOVSppFile			|
+|                                       |Add-HPOVEnclosure                      |
 +---------------------------------------+---------------------------------------+
-|					|Clear-HPOVAlert			|
+|                                       |Add-HPOVPowerDevice                    |
 +---------------------------------------+---------------------------------------+
-|N/A					|Connect-HPOVMgmt			|
+|                                       |Add-HPOVSanManager                     |
 +---------------------------------------+---------------------------------------+
-|					|Copy-HPOVProfile			|
+|                                       |Add-HPOVServer                         |
 +---------------------------------------+---------------------------------------+
-|N/A					|Disconnect-HPOVMgmt			|
+|                                       |Add-HPOVSmtpAlertEmailFilter           |
 +---------------------------------------+---------------------------------------+
-|get-address-pool.py			|Get-HPOVAddressPool			|
+|add-SPP.py                             |Add-HPOVSppFile                        |
 +---------------------------------------+---------------------------------------+
-|get-alerts.py				|Get-HPOVAlert				|
+|                                       |Add-HPOVStoragePool                    |
 +---------------------------------------+---------------------------------------+
-|get-appliance-global-settings.py	|Get-HPOVApplianceGlobalSetting		|
+|                                       |Add-HPOVStorageSystem                  |
 +---------------------------------------+---------------------------------------+
-|get-appliance-network-interfaces.py	|Get-HPOVApplianceNetworkConfig		|
+|                                       |Add-HPOVStorageVolume                  |
 +---------------------------------------+---------------------------------------+
-|get-audit-logs.py			|Get-HPOVAuditLog			|
+|                                       |Clear-HPOVAlert                        |
 +---------------------------------------+---------------------------------------+
-|get-enclosure.py			|Get-HPOVEnclosure			|
+|N/A                                    |Connect-HPOVMgmt                       |
 +---------------------------------------+---------------------------------------+
-|get-enclosure-group.py			|Get-HPOVEnclosureGroup			|
+|                                       |Copy-HPOVProfile                       |
 +---------------------------------------+---------------------------------------+
-|					|Get-HPOVEulaStatus			|
+|N/A                                    |Disconnect-HPOVMgmt                    |
 +---------------------------------------+---------------------------------------+
-|get-health-status.py			|Get-HPOVHealthStatus			|
+|get-address-pool.py                    |Get-HPOVAddressPool                    |
 +---------------------------------------+---------------------------------------+
-|get-interconnects.py			|Get-HPOVInterconnect			|
+|get-alerts.py                          |Get-HPOVAlert                          |
 +---------------------------------------+---------------------------------------+
-|					|Get-HPOVLdap				|
+|get-appliance-global-settings.py       |Get-HPOVApplianceGlobalSetting         |
 +---------------------------------------+---------------------------------------+
-|					|Get-HPOVLdapGroup			|
+|get-appliance-network-interfaces.py    |Get-HPOVApplianceNetworkConfig         |
 +---------------------------------------+---------------------------------------+
-|add-license.py				|Get-HPOVLicense			|
+|get-audit-logs.py                      |Get-HPOVAuditLog                       |
 +---------------------------------------+---------------------------------------+
-|get-logical-interconnect.py		|Get-HPOVLogicalInterconnect		|
+|get-enclosure.py                       |Get-HPOVEnclosure                      |
 +---------------------------------------+---------------------------------------+
-|get-logical-interconnect-groups.py	|Get-HPOVLogicalInterconnectGroup	|
+|get-enclosure-group.py                 |Get-HPOVEnclosureGroup                 |
 +---------------------------------------+---------------------------------------+
-|get-managed-sans.py			|Get-HPOVManagedSan			|
+|                                       |Get-HPOVEulaStatus                     |
 +---------------------------------------+---------------------------------------+
-|get-networks.py			|Get-HPOVNetwork			|
+|get-health-status.py                   |Get-HPOVHealthStatus                   |
 +---------------------------------------+---------------------------------------+
-|get-network-set.py			|Get-HPOVNetworkSet			|
+|get-interconnects.py                   |Get-HPOVInterconnect                   |
 +---------------------------------------+---------------------------------------+
-|N/A					|Get-HPOVNetworkSetCTInfo		|
+|                                       |Get-HPOVInterconnectType               |
 +---------------------------------------+---------------------------------------+
-|					|Get-HPOVPowerDevice			|
+|                                       |Get-HPOVLdap                           |
 +---------------------------------------+---------------------------------------+
-|get-profiles.py			|Get-HPOVProfile			|
+|                                       |Get-HPOVLdapGroup                      |
 +---------------------------------------+---------------------------------------+
-|					|Get-HPOVProfileConnectionList		|
+|get-license.py                         |Get-HPOVLicense                        |
 +---------------------------------------+---------------------------------------+
-|					|Get-HPOVRole				|
+|get-logical-interconnect.py            |Get-HPOVLogicalInterconnect            |
 +---------------------------------------+---------------------------------------+
-|get-san-manager.p			|Get-HPOVSanManager			|
+|get-logical-interconnect-groups.py     |Get-HPOVLogicalInterconnectGroup       |
 +---------------------------------------+---------------------------------------+
-|					|Get-HPOVScmbCertificates		|
+|get-managed-sans.py                    |Get-HPOVManagedSan                     |
 +---------------------------------------+---------------------------------------+
-|get-servers.py				|Get-HPOVServer				|
+|get-networks.py                        |Get-HPOVNetwork                        |
 +---------------------------------------+---------------------------------------+
-|get-server-hardware-type.py		|Get-HPOVServerHardwareType		|
+|get-network-set.py                     |Get-HPOVNetworkSet                     |
 +---------------------------------------+---------------------------------------+
-|define-snmp-read-string.py		|Get-HPOVSnmpReadCommunity		|
+|N/A                                    |Get-HPOVNetworkSetCTInfo               |
 +---------------------------------------+---------------------------------------+
-|add-spp.py				|Get-HPOVSppFile			|
+|                                       |Get-HPOVPowerDevice                    |
 +---------------------------------------+---------------------------------------+
-|add-storage-pool.py			|Get-HPOVStoragePool			|
+|                                       |Get-HPOVProfile                        |
 +---------------------------------------+---------------------------------------+
-|add-storage-system.py			|Get-HPOVStorageSystem			|
+|                                       |Get-HPOVProfileConnectionList          |
 +---------------------------------------+---------------------------------------+
-|add-volume.py				|Get-HPOVStorageVolume			|
+|                                       |Get-HPOVRole                           |
 +---------------------------------------+---------------------------------------+
-|add-volume-template.py			|Get-HPOVStorageVolumeTemplate		|
+|get-san-manager.py                     |Get-HPOVSanManager                     |
 +---------------------------------------+---------------------------------------+
-|get-storage-volume-template-policy.py	|Get-HPOVStorageVolumeTemplateP...	|
+|                                       |Get-HPOVScmbCertificates               |
 +---------------------------------------+---------------------------------------+
-|get-tasks.py				|Get-HPOVTask				|
+|get-servers.py                         |Get-HPOVServer                         |
 +---------------------------------------+---------------------------------------+
-|get-unmanaged-devices.py		|Get-HPOVUnmanagedDevice		|
+|get-server-hardware-type.py            |Get-HPOVServerHardwareType             |
 +---------------------------------------+---------------------------------------+
-|get-uplink-sets.py			|Get-HPOVUplinkSet			|
+|                                       |Get-HPOVServerHardwareTypes            |
 +---------------------------------------+---------------------------------------+
-|add-user.py				|Get-HPOVUser				|
+|get-snmp-read-string.py                |Get-HPOVSnmpReadCommunity              |
 +---------------------------------------+---------------------------------------+
-|get-libver.py				|Get-HPOVVersion			|
+|get-spp.py                             |Get-HPOVSppFile                        |
 +---------------------------------------+---------------------------------------+
-|get-xapi.py				|Get-HPOVXApiVersion			|
+|get-storage-pool.py                    |Get-HPOVStoragePool                    |
 +---------------------------------------+---------------------------------------+
-|					|Import-HPOVSslCertificate		|
+|get-storage-systems.py                 |Get-HPOVStorageSystem                  |
 +---------------------------------------+---------------------------------------+
-|					|Install-HPOVLogicalInterconnec...	|
+|get-volume.py                          |Get-HPOVStorageVolume                  |
 +---------------------------------------+---------------------------------------+
-|install-appliance-fw.py		|Install-HPOVUpdate			|
+|get-connectible-volume-templates.py    |Get-HPOVStorageVolumeTemplate          |
 +---------------------------------------+---------------------------------------+
-|					|New-HPOVAddressRange			|
+|get-storage-volume-template-policy.py  |Get-HPOVStorageVolumeTemplatePolicy    |
 +---------------------------------------+---------------------------------------+
-|get-backup.py				|New-HPOVBackup				|
+|get-tasks.py                           |Get-HPOVTask                           |
 +---------------------------------------+---------------------------------------+
-|import-enclosure.py			|New-HPOVEnclosure			|
+|get-unmanaged-devices.py               |Get-HPOVUnmanagedDevice                |
 +---------------------------------------+---------------------------------------+
-|define-enclosure-group.py		|New-HPOVEnclosureGroup			|
+|get-uplink-sets.py                     |Get-HPOVUplinkSet                      |
 +---------------------------------------+---------------------------------------+
-|					|New-HPOVLdap				|
+|get-users.py                           |Get-HPOVUser                           |
 +---------------------------------------+---------------------------------------+
-|					|New-HPOVLdapGroup			|
+|get-libver.py                          |Get-HPOVVersion                        |
 +---------------------------------------+---------------------------------------+
-|					|New-HPOVLdapServer			|
+|get-xapi.py                            |Get-HPOVXApiVersion                    |
 +---------------------------------------+---------------------------------------+
-|add-license.py				|New-HPOVLicense			|
+|                                       |Import-HPOVSslCertificate              |
 +---------------------------------------+---------------------------------------+
-|					|New-HPOVLogicalInterconnectGroup	|
+|                                       |Install-HPOVLogicalInterconnectFirmware|
++---------------------------------------+---------------------------------------+
+|install-appliance-fw.py                |Install-HPOVUpdate                     |
++---------------------------------------+---------------------------------------+
+|                                       |Invoke-HPOVVcmMigration                |
++---------------------------------------+---------------------------------------+
+|                                       |New-HPOVAddressRange                   |
++---------------------------------------+---------------------------------------+
+|get-backup.py                          |New-HPOVBackup                         |
++---------------------------------------+---------------------------------------+
+|import-enclosure.py                    |New-HPOVEnclosure                      |
++---------------------------------------+---------------------------------------+
+|define-enclosure-group.py              |New-HPOVEnclosureGroup                 |
++---------------------------------------+---------------------------------------+
+|                                       |New-HPOVLdap                           |
++---------------------------------------+---------------------------------------+
+|                                       |New-HPOVLdapGroup                      |
++---------------------------------------+---------------------------------------+
+|                                       |New-HPOVLdapServer                     |
++---------------------------------------+---------------------------------------+
+|add-license.py                         |New-HPOVLicense                        |
++---------------------------------------+---------------------------------------+
+|                                       |New-HPOVLogicalInterconnectGroup       |
 +---------------------------------------+---------------------------------------+
 |define-ethernet-network.py &		| 					|
 |define-fibrechannel-network.py		|New-HPOVNetwork			|
 +---------------------------------------+---------------------------------------+
-|define-network-set.py			|New-HPOVNetworkSet			|
+|define-network-set.py                  |New-HPOVNetworkSet                     |
 +---------------------------------------+---------------------------------------+
-|					|New-HPOVPowerDevice			|
+|                                       |New-HPOVPowerDevice                    |
 +---------------------------------------+---------------------------------------+
-|					|New-HPOVProfile			|
+|                                       |New-HPOVProfile                        |
 +---------------------------------------+---------------------------------------+
-|					|New-HPOVProfileAttachVolume		|
+|                                       |New-HPOVProfileAttachVolume            |
 +---------------------------------------+---------------------------------------+
-|					|New-HPOVProfileConnection		|
+|                                       |New-HPOVProfileConnection              |
 +---------------------------------------+---------------------------------------+
-|					|New-HPOVResource			|
+|                                       |New-HPOVResource                       |
 +---------------------------------------+---------------------------------------+
-|					|New-HPOVRestore			|
+|                                       |New-HPOVRestore                        |
 +---------------------------------------+---------------------------------------+
-|					|New-HPOVSanManager			|
+|                                       |New-HPOVSanManager                     |
 +---------------------------------------+---------------------------------------+
-|					|New-HPOVServer				|
+|                                       |New-HPOVServer                         |
 +---------------------------------------+---------------------------------------+
-|					|New-HPOVStoragePool			|
+|                                       |New-HPOVStoragePool                    |
 +---------------------------------------+---------------------------------------+
-|					|New-HPOVStorageSystem			|
+|                                       |New-HPOVStorageSystem                  |
 +---------------------------------------+---------------------------------------+
-|					|New-HPOVStorageVolume			|
+|                                       |New-HPOVStorageVolume                  |
 +---------------------------------------+---------------------------------------+
-|					|New-HPOVStorageVolumeTemplate		|
+|                                       |New-HPOVStorageVolumeTemplate          |
 +---------------------------------------+---------------------------------------+
-|get-support-dump.py			|New-HPOVSupportDump			|
+|get-support-dump.py                    |New-HPOVSupportDump                    |
 +---------------------------------------+---------------------------------------+
-|					|New-HPOVUnmanagedDevice		|
+|                                       |New-HPOVUnmanagedDevice                |
 +---------------------------------------+---------------------------------------+
-|define-uplink-set.py			|New-HPOVUplinkSet			|
+|define-uplink-set.py                   |New-HPOVUplinkSet                      |
 +---------------------------------------+---------------------------------------+
-|add-user.py				|New-HPOVUser				|
+|add-user.py                            |New-HPOVUser                           |
 +---------------------------------------+---------------------------------------+
-|del-enclosure.py			|Remove-HPOVEnclosure			|
+|del-enclosure.py                       |Remove-HPOVEnclosure                   |
 +---------------------------------------+---------------------------------------+
-|del-enclosure-group.py 		|Remove-HPOVEnclosureGroup		|
+|del-enclosure-group.py                 |Remove-HPOVEnclosureGroup              |
 +---------------------------------------+---------------------------------------+
-|					|Remove-HPOVLkkkap			|
+|                                       |Remove-HPOVLdap                        |
 +---------------------------------------+---------------------------------------+
-|					|Remove-HPOVLdapGroup			|
+|                                       |Remove-HPOVLdapGroup                   |
 +---------------------------------------+---------------------------------------+
-|define-logical-interconnect-group.py	|Remove-HPOVLogicalInterconnect...	|
+|                                       |Remove-HPOVLicense                     |
 +---------------------------------------+---------------------------------------+
-|					|Remove-HPOVNetwork			|
+|del-logical-interconnect-groups.py     |Remove-HPOVLogicalInterconnectGroup    |
 +---------------------------------------+---------------------------------------+
-|del-network-set.py			|Remove-HPOVNetworkSet			|
+|del-network.py                         |Remove-HPOVNetwork                     |
 +---------------------------------------+---------------------------------------+
-|					|Remove-HPOVPowerDevice			|
+|del-network-set.py                     |Remove-HPOVNetworkSet                  |
 +---------------------------------------+---------------------------------------+
-|					|Remove-HPOVProfile			|
+|                                       |Remove-HPOVPendingUpdate               |
 +---------------------------------------+---------------------------------------+
-|					|Remove-HPOVResource			|
+|                                       |Remove-HPOVPowerDevice                 |
 +---------------------------------------+---------------------------------------+
-|					|Remove-HPOVSanManager			|
+|                                       |Remove-HPOVProfile                     |
 +---------------------------------------+---------------------------------------+
-|					|Remove-HPOVServer			|
+|                                       |Remove-HPOVResource                    |
 +---------------------------------------+---------------------------------------+
-|					|Remove-HPOVStoragePool			|
+|                                       |Remove-HPOVSanManager                  |
 +---------------------------------------+---------------------------------------+
-|					|Remove-HPOVStorageSystem		|
+|                                       |Remove-HPOVServer                      |
 +---------------------------------------+---------------------------------------+
-|					|Remove-HPOVStorageVolume		|
+|del-storage-pool.py                    |Remove-HPOVStoragePool                 |
 +---------------------------------------+---------------------------------------+
-|					|Remove-HPOVStorageVolumeTemplate	|
+|del-storage-system.py                  |Remove-HPOVStorageSystem               |
 +---------------------------------------+---------------------------------------+
-|					|Remove-HPOVUser			|
+|del-volume.py                          |Remove-HPOVStorageVolume               |
 +---------------------------------------+---------------------------------------+
-|					|Restart-HPOVAppliance			|
+|del-volume-template.py                 |Remove-HPOVStorageVolumeTemplate       |
 +---------------------------------------+---------------------------------------+
-|					|Search-HPOVAssociations		|
+|                                       |Remove-HPOVUser                        |
 +---------------------------------------+---------------------------------------+
-|					|Search-HPOVIndex			|
+|                                       |Restart-HPOVAppliance                  |
 +---------------------------------------+---------------------------------------+
-|					|Send-HPOVRequest			|
+|                                       |Search-HPOVAssociations                |
 +---------------------------------------+---------------------------------------+
-|					|Set-HPOVAlertAssignToUser		|
+|                                       |Search-HPOVIndex                       |
 +---------------------------------------+---------------------------------------+
-|					|Set-HPOVApplianceGlobalSetting		|
+|                                       |Send-HPOVRequest                       |
 +---------------------------------------+---------------------------------------+
-|					|Set-HPOVApplianceNetworkConfig		|
+|                                       |Set-HPOVAlert                          |
 +---------------------------------------+---------------------------------------+
-|					|Set-HPOVEulaStatus			|
+|                                       |Set-HPOVAlertAssignToUser              |
 +---------------------------------------+---------------------------------------+
-|					|Set-HPOVInitialPassword		|
+|                                       |Set-HPOVApplianceGlobalSetting         |
 +---------------------------------------+---------------------------------------+
-|					|Set-HPOVManagedSan			|
+|                                       |Set-HPOVApplianceNetworkConfig         |
 +---------------------------------------+---------------------------------------+
-|					|Set-HPOVNetwork			|
+|                                       |Set-HPOVEulaStatus                     |
 +---------------------------------------+---------------------------------------+
-|					|Set-HPOVNetworkSet			|
+|                                       |Set-HPOVInitialPassword                |
 +---------------------------------------+---------------------------------------+
-|					|Set-HPOVPrompt				|
+|                                       |Set-HPOVLdapGroupRole                  |
 +---------------------------------------+---------------------------------------+
-|					|Set-HPOVResource			|
+|                                       |Set-HPOVManagedSan                     |
 +---------------------------------------+---------------------------------------+
-|					|Set-HPOVRole				|
+|                                       |Set-HPOVNetwork                        |
 +---------------------------------------+---------------------------------------+
-|					|Set-HPOVSanManager			|
+|                                       |Set-HPOVNetworkSet                     |
 +---------------------------------------+---------------------------------------+
-|					|Set-HPOVServerPower			|
+|                                       |Set-HPOVPrompt                         |
 +---------------------------------------+---------------------------------------+
-|					|Set-HPOVSnmpReadCommunity		|
+|                                       |Set-HPOVResource                       |
 +---------------------------------------+---------------------------------------+
-|					|Set-HPOVStorageVolumeTemplateP...	|
+|                                       |Set-HPOVRole                           |
 +---------------------------------------+---------------------------------------+
-|					|Set-HPOVUser				|
+|                                       |Set-HPOVSanManager                     |
 +---------------------------------------+---------------------------------------+
-|					|Show-HPOVAppliance			|
+|                                       |Set-HPOVServerPower                    |
 +---------------------------------------+---------------------------------------+
-|					|Show-HPOVFirmwareReport		|
+|                                       |Set-HPOVSMTPConfig                     |
 +---------------------------------------+---------------------------------------+
-|					|Show-HPOVLdapGroups			|
+|define-snmp-read-string.py             |Set-HPOVSnmpReadCommunity              |
 +---------------------------------------+---------------------------------------+
-|					|Show-HPOVSSLCertificate		|
+|                                       |Set-HPOVStorageVolume                  |
 +---------------------------------------+---------------------------------------+
-|					|Stop-HPOVAppliance			|
+|                                       |Set-HPOVStorageVolumeTemplatePolicy    |
 +---------------------------------------+---------------------------------------+
-|					|Update-HPOVEnclosure			|
+|                                       |Set-HPOVUser                           |
 +---------------------------------------+---------------------------------------+
-|					|Update-HPOVLogicalInterconnect		|
+|                                       |Set-HPOVUserPassword                   |
 +---------------------------------------+---------------------------------------+
-|					|Update-HPOVSanManager			|
+|                                       |Set-HPOVUserRole                       |
 +---------------------------------------+---------------------------------------+
-|					|Update-HPOVStorageSystem		|
+|                                       |Show-HPOVAppliance                     |
 +---------------------------------------+---------------------------------------+
-|N/A					|Wait-HPOVApplianceStart		|
+|                                       |Show-HPOVFirmwareReport                |
 +---------------------------------------+---------------------------------------+
-|N/A					|Wait-HPOVTaskAccepted			|
+|                                       |Show-HPOVLdapGroups                    |
 +---------------------------------------+---------------------------------------+
-|N/A					|Wait-HPOVTaskComplete			|
+|                                       |Show-HPOVLogicalInterconnectMacTable   |
 +---------------------------------------+---------------------------------------+
-|N/A					|Wait-HPOVTaskStart			|
+|                                       |Show-HPOVSSLCertificate                |
++---------------------------------------+---------------------------------------+
+|                                       |Show-HPOVUserSession                   |
++---------------------------------------+---------------------------------------+
+|                                       |Stop-HPOVAppliance                     |
++---------------------------------------+---------------------------------------+
+|                                       |Update-HPOVEnclosure                   |
++---------------------------------------+---------------------------------------+
+|                                       |Update-HPOVLogicalInterconnect         |
++---------------------------------------+---------------------------------------+
+|                                       |Update-HPOVSanManager                  |
++---------------------------------------+---------------------------------------+
+|                                       |Update-HPOVStorageSystem               |
++---------------------------------------+---------------------------------------+
+|N/A                                    |Wait-HPOVApplianceStart                |
++---------------------------------------+---------------------------------------+
+|N/A                                    |Wait-HPOVTaskAccepted                  |
++---------------------------------------+---------------------------------------+
+|N/A                                    |Wait-HPOVTaskComplete                  |
++---------------------------------------+---------------------------------------+
+|N/A                                    |Wait-HPOVTaskStart                     |
 +---------------------------------------+---------------------------------------+
