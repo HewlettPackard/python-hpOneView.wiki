@@ -82,9 +82,9 @@
 +---------------------------------------+---------------------------------------+
 |get-servers.py                         |Get-HPOVServer                         |
 +---------------------------------------+---------------------------------------+
-|get-server-hardware-type.py            |Get-HPOVServerHardwareType             |
+|get-server-hardware-types.py           |Get-HPOVServerHardwareType             |
 +---------------------------------------+---------------------------------------+
-|                                       |Get-HPOVServerHardwareTypes            |
+|get-server-hardware-types.py           |Get-HPOVServerHardwareTypes            |
 +---------------------------------------+---------------------------------------+
 |get-snmp-read-string.py                |Get-HPOVSnmpReadCommunity              |
 +---------------------------------------+---------------------------------------+
