@@ -22,28 +22,17 @@ CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
 TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-HP OneView Python Scripting
-===========================
-
 Objectives
 ----------
 
-This setup guide is designed to provide you with a basic understanding
-to utilize the python-hpOneView Python library and example scripts to
-configure and support basic scripting of HP OneView.
+This setup guide is designed to provide you with a basic understanding to
+installthe python-hpOneView Python library and example script.
 
 Description
 -----------
 
-In this lab, you will install the necessary components to utilize the HP
+In this guide, you will install the necessary components to utilize the HP
 OneView Appliance with the OneView Python libraries.
-
-Prerequisites
--------------
-
-It is expected that the following setup has been performed in the proof
-of concept lab environment. Please see Appendix A in this Lab guide for
-additional information.
 
 Exercise 1: Install the Required Components
 ===========================================
@@ -51,9 +40,9 @@ Exercise 1: Install the Required Components
 Description
 -----------
 
-This lab will validate the correct version of Python is installed and in
-the system and that the HP OneView appliance is installed and ready for
-use.
+This section you will install Python, validate the correct version of Python is
+installed, verify that Python is in the system and that the HP OneView appliance
+is installed and ready for use.
 
 Task 1. Install version 3.4.x of the Python Interpreter
 -------------------------------------------------------
