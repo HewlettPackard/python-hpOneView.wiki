@@ -68,3 +68,67 @@ Task 1. Install version 3.4.x of the Python Interpreter
 
 Task 2. Download and install the latest version of the Python library for HP OneVew.
 ------------------------------------------------------------------------------------
+
+1. Download the latest version of the Python library for HP OneView from GitHub. When you download from this URL the current top of tree source will be downloaded. In other words if you download the file today and download it again tomorrow it may be different:
+
+    [https://github.com/HewlettPackard/python-hpOneView/archive/master.zip](https://github.com/HewlettPackard/python-hpOneView/archive/master.zip)
+
+2. Unpack the python-hpOneView zip file that you downloaded
+
+3. Open a command prompt and cd to the directory where you unpacked the python-hpOneView.zip file and run the command “python setup.py install” to install the library.
+
+![Screen capture running the command "python setup.py install"](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/windows_install/python_setup.py_install.png)
+
+Task 3. Validate Python version and connect to the Appliance
+------------------------------------------------------------
+
+Open a command prompt and type python to validate that Python 3.4.x is
+installed and in the system path:
+
+1. This will launch the python interpreter and show the version. Type “exit()” and press return to exit back to the command prompt.
+
+2. If you get the message ‘python’ is not recognized as an internal or external interpreter see “Case 3” in the troubleshooting appendix.
+
+![Screen capture showing that running python starts the python interpreter"](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/windows_install/python_path_check.png)
+
+3. Change directory to the location where you unzipped the OneView Python library and to the examples/scripts sub folder. For example:
+
+```
+   cd C:\Users\Administrator\Downloads\python-hpOneView-master\examples\scripts
+```
+
+![Screen capture showing the location of the examples scripts folder"](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/windows_install/example_scripts_location.png)
+
+
+4. Run the “get-xapi.py” script to verify that communication and authentication with the OneView appliance.
+
+![Screen capture showing the execution of the get-xai.py script"](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/windows_install/get-xapi.png)
+
+Verify that you see a current and minimum version and do not have a login failed message. If you do see a login failed ensure that the username and password options are correctly specified.
+
+Appendix A: Troubleshooting
+===========================
+
+Case 1. UnicodeEncodeError: ‘charmap’ codec can’t encode character
+------------------------------------------------------------------
+
+If you get an error that looks like this it is because the default
+Windows terminal is not set to display Unicode characters.
+
+![Screen capture showing the error "UnicodeEncodeError: 'charmap' codec can't encode character '\u2013'"](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/windows_install/traceback.png)
+
+This can be resolved by changing the code page that is used for the console display by using the “Change Code Page” command in the command prompt “chcp 65001”. 65001 is Microsoft’s name for the UTF-8 character encoding scheme.
+
+![Screen capture showing command "chcp 65001"](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/windows_install/chcp_65001.png)
+
+NOTE: Entering this command only temporarily changes the code page for this single instance of the command prompt. There is a registry entry that can be modified to make the default code page be UTF-8 instead of ASCII but that is beyond the scope of this document.
+
+Case 2.  ‘python’ is not recognized as an internal or external command
+----------------------------------------------------------------------
+When you try to run “python” you get the following error message:
+
+![Screen capture showing command "chcp 65001"](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/windows_install/python_not_in_path.png)
+
+This means that the Python interpreter is not in the system path. You can add it by going to computer properties -> Advanced Settings -> Advanced tab -> Environment Variables button -> Scroll down in the System variables list select Path -> Edit and add “C:\Python34\;” without the quotes to the front of the “Variable value” line. Close and reopen the command prompt and you should now be able to run pyton.
+
+![Screen capture showing command "chcp 65001"](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/windows_install/windows_path.png)
