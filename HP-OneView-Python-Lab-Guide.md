@@ -24,7 +24,7 @@ this guide. Please see Appendix A in this Lab guide for additional
 information.
 
 * Python 3.4.x installed and up to dat
-* [Notepad++]((https://notepad-plus-plus.org/) is installed
+* [Notepad++](https://notepad-plus-plus.org/) is installed
 * HP OneView Appliance running and configured for use
 * Hardware that can be managed and monitored by the appliance (HP C7000
   Enclosure with Virtual Connect, ProLiant BL servers, ProLiant DL servers)
