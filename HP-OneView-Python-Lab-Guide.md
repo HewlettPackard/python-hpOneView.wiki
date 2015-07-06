@@ -259,15 +259,17 @@ Notepad++
     password for your Enclosure OA's (ENC_USR and PASS), Your 3PAR storage
     (STO_USR and PASS) and your DL iLO credentials (SRV_USR and PASS):
 
-    **HOST=<ONEVIEW APPLIANCE IP>**
-    **PASS=HP1nvent**
-    **ENC_USR=<USERNAME>**
-    **ENC_PASS=<PASSWORD>**
-    **STO_USR=<USERNAME>**
-    **STO_PASS=<PASSWORD>**
-    **SRV_ADDR=<ProLiant DL ilO address>**
-    **SRV_USR=<USERNAME>**
-    **SRV_PASS=<PASSWORD>**
+    ```
+    HOST=<ONEVIEW APPLIANCE IP>
+    PASS=HP1nvent
+    ENC_USR=<USERNAME>
+    ENC_PASS=<PASSWORD>
+    STO_USR=<USERNAME>
+    STO_PASS=<PASSWORD>
+    SRV_ADDR=<ProLiant DL ilO address>
+    SRV_USR=<USERNAME>
+    SRV_PASS=<PASSWORD>
+    ```
 
 3. Open a command prompt and locate the location where you unpacked the sample scripts;
 
