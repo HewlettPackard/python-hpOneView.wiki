@@ -1,32 +1,12 @@
 python-hpOneView Windows Setup Guide
 ====================================
 
-The MIT License (MIT)
-
-Permission is hereby granted, free of charge, to any person obtaining a
-copy of this software and associated documentation files (the
-"Software"), to deal in the Software without restriction, including
-without limitation the rights to use, copy, modify, merge, publish,
-distribute, sublicense, and/or sell copies of the Software, and to
-permit persons to whom the Software is furnished to do so, subject to
-the following conditions:
-
-The above copyright notice and this permission notice shall be included
-in all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
-OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
-TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
-SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
 Objectives
 ----------
 
-This setup guide is designed to provide you with a basic understanding to
-installthe python-hpOneView Python library and example script.
+This setup guide is designed to provide you with basic understanding of the
+installation of Python and the python-hpOneView library with example scripts in
+a Microsoft Windows environment.
 
 Description
 -----------
@@ -40,9 +20,9 @@ Exercise 1: Install the Required Components
 Description
 -----------
 
-This section you will install Python, validate the correct version of Python is
-installed, verify that Python is in the system and that the HP OneView appliance
-is installed and ready for use.
+In this section you will install Python, validate that the correct version of
+Python is installed, verify that Python is in the system path and that the HP
+OneView appliance is installed and ready for use.
 
 Task 1. Install version 3.4.x of the Python Interpreter
 -------------------------------------------------------
@@ -121,3 +101,26 @@ When you try to run “python” you get the following error message:
 This means that the Python interpreter is not in the system path. You can add it by going to computer properties -> Advanced Settings -> Advanced tab -> Environment Variables button -> Scroll down in the System variables list select Path -> Edit and add “C:\Python34\;” without the quotes to the front of the “Variable value” line. Close and reopen the command prompt and you should now be able to run pyton.
 
 ![Screen capture showing command "chcp 65001"](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/windows_install/windows_path.png)
+
+The MIT License (MIT)
+---------------------
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be included
+in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
