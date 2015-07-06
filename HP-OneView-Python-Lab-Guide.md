@@ -52,13 +52,13 @@ and press return to exit back to the command prompt.
 2. If you get the message ‘python’ is not recognized as an internal or
 external interpreter see “Case 3” in the troubleshooting appendix.
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image1.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image1.png)
 
 3. Change directories to the location where you unpacked the example Python library, you should see a list of the available scripts as shown below.
 
 * cd C:\Users\<UserName>\python-hpOneView\example\scripts:
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image2.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image2.png)
 
 4. Script usage information is provided for each script. In general each of the
    scripts accept the same base arguments. “-a <OneView Appliance IP> -u
@@ -68,17 +68,17 @@ external interpreter see “Case 3” in the troubleshooting appendix.
    using the get-xapi.py script, enter –a <IP address> -u <user name> -p
    <password> of the appliance via the command line arguments.
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image3.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image3.png)
 
 6. Execute additional example scripts;
 
 - a. get-health-status.py
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image4.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image4.png)
 
 - b. get-spp.py (NOTE: if you get an error displaying the output of this script see the troubleshooting appendix in this guide)
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image5.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image5.png)
 
 Task 2. Optional: examine the HP OneView user interface
 -------------------------------------------------------
