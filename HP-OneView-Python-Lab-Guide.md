@@ -72,13 +72,13 @@ external interpreter see “Case 3” in the troubleshooting appendix.
 
 6. Execute additional example scripts;
 
-- a. get-health-status.py
+    - a. get-health-status.py
 
-    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image4.png)
+        ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image4.png)
 
-- b. get-spp.py (NOTE: if you get an error displaying the output of this script see the troubleshooting appendix in this guide)
+    - b. get-spp.py (NOTE: if you get an error displaying the output of this script see the troubleshooting appendix in this guide)
 
-    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image5.png)
+        ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image5.png)
 
 Task 2. Optional: examine the HP OneView user interface
 -------------------------------------------------------
@@ -89,56 +89,59 @@ user interface.
 1. Open a browser and specify the IP address or hostname of your HP OneView
    appliance.
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image6.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image6.png)
 
 2. Specify your credentials and click Login.
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image7.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image7.png)
 
-The default page displayed is the Dashboard. This page provides an at-a-glance view of the configured elements and any alerts that may exist.
+    The default page displayed is the Dashboard. This page provides an
+    at-a-glance view of the configured elements and any alerts that may exist.
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image8.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image8.png)
 
-3. On the upper right side of the Dashboard page, click the Activity icon.
-At this time, there is not likely to be any activity displayed.
+3. On the upper right side of the Dashboard page, click the Activity icon. At
+   this time, there is not likely to be any activity displayed.
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image9.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image9.png)
 
 4. Click the Session icon.
 
-Your user ID and time logged in during this session appears.
+    Your user ID and time logged in during this session appears.
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image10.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image10.png)
 
 5. Click the Help icon.
 
-You can browse help for this page, browse through the help guide, and access the HP OneView forum.
+    You can browse help for this page, browse through the help guide, and access the HP OneView forum.
 
 
 
 6. Click HP OneView Forum.
 
-A second tab opens displaying various postings. Close the tab when done.
+    A second tab opens displaying various postings. Close the tab when done.
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image11.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image11.png)
 
 7. In the main menu, click the down arrow to view the choices.
 
 8. Click Settings.
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image12.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image12.png)
 
-A variety of information can be viewed and edited from this page including system-wide settings for the appliance, configuration of addresses and identifiers, and security settings.
+    A variety of information can be viewed and edited from this page including
+    system-wide settings for the appliance, configuration of addresses and
+    identifiers, and security settings.
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image13.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image13.png)
 
 9. Click Overview to view the drop-down menu.
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image14.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image14.png)
 
 10. Scroll down the listing to see the various options available.
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image15.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image15.png)
 
 
 11. Click any of the other options in the drop-down menu to see the settings and
@@ -149,7 +152,7 @@ A variety of information can be viewed and edited from this page including syste
     that are available.  The Actions drop-down menu displayed is context
     sensitive; it will vary depending on the page you are on.
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image16.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image16.png)
 
 Task 3. Locate the HP OneView Python Library and Example Scripts
 ----------------------------------------------------------------
@@ -162,21 +165,21 @@ In this task, you will locate the HP OneView Python Library and example scripts.
    library itself and the examples folder contains the example scripts.
 
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image17.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image17.png)
 
 2. Using Windows explorer, navigate to the python-hpOneView\examples\scripts folder:
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image18.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image18.png)
 
-The example scripts in this folder serve two distinct purposes. First, they
-demonstrate at a python source code level how to use the OneView library.
-Second, they function as independent executable commands that can be used
-directly with no knowledge of Python. This lab focuses on the later
-functionality.
+    The example scripts in this folder serve two distinct purposes. First, they
+    demonstrate at a python source code level how to use the OneView library.
+    Second, they function as independent executable commands that can be used
+    directly with no knowledge of Python. This lab focuses on the later
+    functionality.
 
 3. Locate the build.bat file, right click on it and select edit with Notepad++
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image19.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image19.png)
 
 
 4. The buid.bat file demonstrates how some of the example scripts can be used to
@@ -184,42 +187,41 @@ functionality.
    variables that need to be defined to match the environment that is going to
    be managed by HP OneView.
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image20.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image20.png)
 
-Continue to scroll down through the build.bat script. After setting up the
-environmental variables the batch file starts by defining new Ethernet networks
-VLAN’s 10, 20, 30, 40, 50 and 60 in an Active/Active configuration using the
-define-ethernet-network.py example script. It does this with multiple calls to
-the script using a “for” loop. The important part to understand is that the
-define-ethernet-network.py script can be used to define new networks in HP
-OneView. For example, to define an Ethernet network named VLAN-80 using a VLAN
-ID of 80:
+    Continue to scroll down through the build.bat script. After setting up the
+    environmental variables the batch file starts by defining new Ethernet
+    networks VLAN’s 10, 20, 30, 40, 50 and 60 in an Active/Active configuration
+    using the define-ethernet-network.py example script. It does this with
+    multiple calls to the script using a “for” loop. The important part to
+    understand is that the define-ethernet-network.py script can be used to
+    define new networks in HP OneView. For example, to define an Ethernet
+    network named VLAN-80 using a VLAN ID of 80:
 
-```
+    ```
     python define-ethernet-network.py -a <HOST> -u <USER> -p <PASS> -n VLAN-80 –v 80
-```
+    ```
 
-The define-ethernet-network.py example script can be used directly to add
-networks to OneView. The example build.bat file is simply a collection of
-examples that will build up a complete environment in OneView using the example
-python scripts. Continue to walk through the bat file and examine how it builds
-out the environment. Notice in each section a different example script is being
-used to perform a new task. The Windows batch file is simply being used to group
-multiple scripts together in order to demonstrate automating the scripting
-processes.
-
+    The define-ethernet-network.py example script can be used directly to add
+    networks to OneView. The example build.bat file is simply a collection of
+    examples that will build up a complete environment in OneView using the
+    example python scripts. Continue to walk through the bat file and examine
+    how it builds out the environment. Notice in each section a different
+    example script is being used to perform a new task. The Windows batch file
+    is simply being used to group multiple scripts together in order to
+    demonstrate automating the scripting processes.
 
 5. Open a command prompt and locate the location where you unpacked the sample scripts;
 
-* C:\Windows\<User>\Downloads\python-hpOneView\example\scripts
+    * C:\Windows\<User>\Downloads\python-hpOneView\example\scripts
 
 6. Use the define-ethernet-network.py script to define a VLAN-80 as described above.
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image21.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image21.png)
 
 7. Use the web interface to access the networks section in HP OneView to see that the new network has been defined.
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image22.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image22.png)
 
 8. Use the define-ethernet-network.py script to create a VLAN-90 with the Preferred Bandwidth set to 1GB and the Maximum bandwidth set to 4GB. (Hint: use the –h flag to see the script help)
 
@@ -246,52 +248,52 @@ Task 1. Edit build.bat using Notepad++
 folder. Locate the build.bat file, right click on it and select edit with
 Notepad++
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image19.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image19.png)
 
 2. This file needs to be modified to match the Lab environment.
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image20.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image20.png)
 
 
-Change the lines to match your environment including your username and password
-for your Enclosure OA's (ENC_USR and PASS), Your 3PAR storage (STO_USR and PASS)
-and your DL iLO credentials (SRV_USR and PASS):
+    Change the lines to match your environment including your username and
+    password for your Enclosure OA's (ENC_USR and PASS), Your 3PAR storage
+    (STO_USR and PASS) and your DL iLO credentials (SRV_USR and PASS):
 
-**HOST=<ONEVIEW APPLIANCE IP>**
-**PASS=HP1nvent**
-**ENC_USR=<USERNAME>**
-**ENC_PASS=<PASSWORD>**
-**STO_USR=<USERNAME>**
-**STO_PASS=<PASSWORD>**
-**SRV_ADDR=<ProLiant DL ilO address>**
-**SRV_USR=<USERNAME>**
-**SRV_PASS=<PASSWORD>**
+    **HOST=<ONEVIEW APPLIANCE IP>**
+    **PASS=HP1nvent**
+    **ENC_USR=<USERNAME>**
+    **ENC_PASS=<PASSWORD>**
+    **STO_USR=<USERNAME>**
+    **STO_PASS=<PASSWORD>**
+    **SRV_ADDR=<ProLiant DL ilO address>**
+    **SRV_USR=<USERNAME>**
+    **SRV_PASS=<PASSWORD>**
 
 3. Open a command prompt and locate the location where you unpacked the sample scripts;
 
-* C:\Windows\<User>\Downloads\python-hpOneView\example\scripts
+    * C:\Windows\<User>\Downloads\python-hpOneView\example\scripts
 
 4. Run the build.bat file:
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image23.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image23.png)
 
 5. Running the bat file will take a while, make sure to watch the output to see
    the status of each of the steps.
 
 6. Use the HP OneView web interface to see each of the elements being added.
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image24.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image24.png)
 
 7. The HP OneView activity screen will show a live list of the activities
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image25.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image25.png)
 
 8. Once the build.bat file has completed you will have full environment,
    including Networks, Network Sets, Logical Interconnect Group, Enclosure
    Group, 3Par Storage, Enclosure, Blades, DL’s, Assigned and Unassigned Server
    profiles with provisioned storage, etc.
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image26.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image26.png)
 
 9. NOTE: A second batch file name clean.bat is also included with the example
    scripts. The clean.bat will **REMOVE EVERYTING** from the HP OneView
@@ -317,20 +319,20 @@ enclosure in monitored mode.
    monitored mode.
 
 2. Import the enclosure  into OneView using add-enclosure.py script
-```
-Primary OA IP: <OA IP>
-Login: <USERNAME>
-Password: <PASSWORD>
-```
+    ```
+    Primary OA IP: <OA IP>
+    Login: <USERNAME>
+    Password: <PASSWORD>
+    ```
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image27.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image27.png)
 
 
 3. Once the script has completed open the Web UI and verify that the new
    enclosure has been added.  Tour around the Web interface and examine the
    differences between a Managed and a Monitored enclosure.
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image28.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image28.png)
 
 Task 2. Get a List of Enclosures that are Managed or Monitored by HP OneView
 ----------------------------------------------------------------------------
@@ -339,14 +341,14 @@ Task 2. Get a List of Enclosures that are Managed or Monitored by HP OneView
    “get-enclosure.py” script.  Use this output to get the name of the monitored
    enclosure.
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image29.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image29.png)
 
 2. Run it again but this time use the –r argument. Many of the example scripts
    will display the full JSON output that was received directly from the
    appliance. Some, scripts also offer an argument that will format the output
    in a more human readable way as in the case with this example.
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image30.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image30.png)
 
 
 Task 3. Remove the Monitored enclosure
@@ -363,15 +365,16 @@ Task 4. Add a DL360 Gen 9 as a managed device
    “add-server.py” script.  Use the iLO ip address of the server.
 
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image31.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image31.png)
 
 Task 5. Add a DL380p Gen 8 as a monitored device
+------------------------------------------------
 
 1. From the command prompt in the example scripts directory run the
    “add-server.py” script.  Use the iLO ip address of the server.  Make sure to
    add it as monitored and not managed server!
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image32.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image32.png)
 
 
 2. Once the script has completed open the Web UI and verify that the new servers
@@ -410,7 +413,7 @@ storage, add the host to the storage system, setup the zoning through the fabric
 and present the LUN to the physical server. As such the define-profile.py script
 is the most complex example script. Examine the help output:
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image33.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image33.png)
 
 Task 2. Use the define-profile.py script to create a DL server profile
 ----------------------------------------------------------------------
@@ -424,11 +427,11 @@ Task 2. Use the define-profile.py script to create a DL server profile
 
 2. Create the server profile in HP OneView using define-profile.py script
 
-* Profile name: ESX1
-* iLO IP: <iLO IP>
-* spp: bp-hp-service-pack-for-proliant-oneview-2014-11-30-05.iso
+    * Profile name: ESX1
+    * iLO IP: <iLO IP>
+    * spp: bp-hp-service-pack-for-proliant-oneview-2014-11-30-05.iso
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image34.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image34.png)
 
 3. It will take a while to create this server profile since the firmware needs
    to be applied to the server.  During this time, use the web GUI to explore
@@ -443,7 +446,7 @@ Task 3. Use the define-connection-list.py and define-profile.py scripts to creat
    each connection. Run the script with the –h argument and examine the help
    output:
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image35.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image35.png)
 
 
 2. From the command prompt in the example scripts directory run the
@@ -454,12 +457,12 @@ Task 3. Use the define-connection-list.py and define-profile.py scripts to creat
    storage connectivity and the ability to boot from SAN.
 
 3. Create the server profile in HP OneView using define-connection-list.py, the exact commands are (4 individual, single lines):
-```
-python define-connection-list.py -a <host> -u Administrator -p HP1nvent -n "Prod-A" -net "Production-A" -func Ethernet -gbps 6 -cl connection.lst -i 1 -ns
-python define-connection-list.py -a <host> -u Administrator -p HP1nvent -n "Prod-B" -net "Production-B" -func Ethernet -gbps 6 -cl connection.lst -i 2 -ns -app
-python define-connection-list.py -a <host> -u Administrator -p HP1nvent -n "FC-A" -net "3PAR SAN A" -func FibreChannel -bp "Primary" -cl connection.lst -i 3 –app
-python define-connection-list.py -a <host> -u Administrator -p HP1nvent -n "FC-B" -net "3PAR SAN B" -func FibreChannel -bp "Secondary" -cl connection.lst -i 4 –app
-```
+    ```
+    python define-connection-list.py -a <host> -u Administrator -p HP1nvent -n "Prod-A" -net "Production-A" -func Ethernet -gbps 6 -cl connection.lst -i 1 -ns
+    python define-connection-list.py -a <host> -u Administrator -p HP1nvent -n "Prod-B" -net "Production-B" -func Ethernet -gbps 6 -cl connection.lst -i 2 -ns -app
+    python define-connection-list.py -a <host> -u Administrator -p HP1nvent -n "FC-A" -net "3PAR SAN A" -func FibreChannel -bp "Primary" -cl connection.lst -i 3 –app
+    python define-connection-list.py -a <host> -u Administrator -p HP1nvent -n "FC-B" -net "3PAR SAN B" -func FibreChannel -bp "Secondary" -cl connection.lst -i 4 –app
+    ```
 
 4. Using Windows explorer, navigate to the python-hpOneView\examples\scripts
    folder and use notepad++ to examine the connection.lst file that you just
@@ -473,7 +476,7 @@ python define-connection-list.py -a <host> -u Administrator -p HP1nvent -n "FC-B
    run once for each LUN. Run the script with the –h argument and examine the
    help output:
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image36.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image36.png)
 
 6. From the command prompt in the example scripts directory run the
    “define-san-storage-list.py” script. You will use this script to create a new
@@ -482,10 +485,10 @@ python define-connection-list.py -a <host> -u Administrator -p HP1nvent -n "FC-B
 
 7. Create the server profile in HP OneView using “define-san-storage-list.py,
    the exact commands are:
-```
-python define-san-storage-list.py -a <host> -u Administrator -p HP1nvent -o VMware -n boot3 -sl san.lst -cl connection.lst
-python define-san-storage-list.py -a <host> -u Administrator -p HP1nvent -o VMware -n datastore1 -sl san.lst -cl connection.lst  -app
-```
+    ```
+    python define-san-storage-list.py -a <host> -u Administrator -p HP1nvent -o VMware -n boot3 -sl san.lst -cl connection.lst
+    python define-san-storage-list.py -a <host> -u Administrator -p HP1nvent -o VMware -n datastore1 -sl san.lst -cl connection.lst  -app
+    ```
 
 8. From the command prompt in the example scripts directory run the
    “define-profile.py” script.  You will use the script to create a profile on
@@ -493,12 +496,12 @@ python define-san-storage-list.py -a <host> -u Administrator -p HP1nvent -o VMwa
 
 9. Create the server profile in HP OneView using define-profile.py script
 
-* Profile name: Profile-Enc1Bay3
-* Server name: “Encl1, bay 3”
-* Connection list: connection.lst
-* SAN list: san.lst
+    * Profile name: Profile-Enc1Bay3
+    * Server name: “Encl1, bay 3”
+    * Connection list: connection.lst
+    * SAN list: san.lst
 
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image37.png)
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image37.png)
 
 Summary
 -------
@@ -506,7 +509,6 @@ During this lab exercise, you executed the define-profile.py script.  This
 script created a server profile and assigned it to the first available blade in
 the enclosure.  Take some extra time and take a closer look at the code in the
 script that was used to create the server profiles.
-
 
 
 Appendix A: Pre-Requisites installation
@@ -517,13 +519,11 @@ Task 1. Install version 3.4.x of the Python Interpreter
 1. Download the Windows Python 64-bit installer and run it to start the
    installation:
 
-[https://www.python.org/ftp/python/3.4.3/python-3.4.3.amd64.msi](https://www.python.org/ftp/python/3.4.3/python-3.4.3.amd64.msi)
+    [https://www.python.org/ftp/python/3.4.3/python-3.4.3.amd64.msi](https://www.python.org/ftp/python/3.4.3/python-3.4.3.amd64.msi)
 
 2. During the installation accept all of the defaults until the following screen comes up. Make sure to install the “Add python.exe to Path” feature.
 
-
-![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image38.png)
-
+    ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image38.png)
 
 Task 2. Download and install the latest version of the Python library for HP OneVew.
 ------------------------------------------------------------------------------------
@@ -533,7 +533,7 @@ Task 2. Download and install the latest version of the Python library for HP One
    downloaded. In other words if you download the file today and download it
    again tomorrow it may be different:
 
-[https://github.com/HewlettPackard/python-hpOneView/archive/master.zip](https://github.com/HewlettPackard/python-hpOneView/archive/master.zip)
+    [https://github.com/HewlettPackard/python-hpOneView/archive/master.zip](https://github.com/HewlettPackard/python-hpOneView/archive/master.zip)
 
 
 2. Unpack the python-hpOneView zip file that you downloaded
@@ -541,7 +541,6 @@ Task 2. Download and install the latest version of the Python library for HP One
 3. Open a command prompt and cd to the directory where you unpacked the
    python-hpOneView.zip file and run the command “python setup.py install” to
    install the library.
-
 
 
 Appendix B: Troubleshooting
