@@ -6,5 +6,5 @@ The public mailing list is here:
 
 * [HP OneView Python Windows Setup Guide](HP-OneView-Python-Windows-Setup-Guide)
 * [HP OneView Python Lab Guide](HP-OneView-Python-Lab-Guide)
-* [Python example scrtip to PowerShell CMDlet Mappings](Python-Script-to-PowerShell-CMDlet-mapping)
+* [Python example script to PowerShell CMDlet Mappings](Python-Script-to-PowerShell-CMDlet-mapping)
 * [HP OneView API Version 101 Implementation Status](HP-OneView-API-Version-101-Implementation-Status)
