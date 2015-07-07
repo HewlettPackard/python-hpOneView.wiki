@@ -1,8 +1,7 @@
 WELCOME to the python-hpOneView wiki!
 
 
-The public mailing list is here:
-[https://groups.google.com/forum/#!forum/hp-oneview-python]
+Public mailing list: https://groups.google.com/forum/#!forum/hp-oneview-python
 
 * [HP OneView Python Windows Setup Guide](HP-OneView-Python-Windows-Setup-Guide)
 * [HP OneView Python Lab Guide](HP-OneView-Python-Lab-Guide)
