@@ -57,11 +57,15 @@ Interconnects, server profiles and more.
 Prerequisites
 -------------
 
-It is expected that the following setup has been installed , prior to using
-this guide. Please see Appendix A in this Lab guide for additional
+It is expected that the following setup has been installed, prior to using this
+guide. NOTE: This guide was created for a use in a dedicated LAB environment
+with multiple hardware resources avaliable. If you are using this guide in your
+own environment you might not have the exact type of hardware that is described
+in the section. However, the example of the script usage should still be a valid
+reference point. Please see Appendix A in this Lab guide for additional
 information.
 
-* Python 3.4.x installed and up to dat
+* Python 3.4.x installed and up to date
 * [Notepad++](https://notepad-plus-plus.org/) is installed
 * HP OneView Appliance running and configured for use
 * Hardware that can be managed and monitored by the appliance (HP C7000
