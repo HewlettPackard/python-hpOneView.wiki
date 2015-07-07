@@ -1,3 +1,22 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Windows Setup Guide](#windows-setup-guide)
+  - [Objectives](#objectives)
+  - [Description](#description)
+- [Exercise 1: Install the Required Components](#exercise-1-install-the-required-components)
+  - [Description](#description-1)
+  - [Task 1. Install version 3.4.x of the Python Interpreter](#task-1-install-version-34x-of-the-python-interpreter)
+  - [Task 2. Download and install the latest version of the Python library for HP OneVew.](#task-2-download-and-install-the-latest-version-of-the-python-library-for-hp-onevew)
+  - [Task 3. Validate Python version and connect to the Appliance](#task-3-validate-python-version-and-connect-to-the-appliance)
+- [Appendix A: Troubleshooting](#appendix-a-troubleshooting)
+  - [Case 1. UnicodeEncodeError: ‘charmap’ codec can’t encode character](#case-1-unicodeencodeerror-%E2%80%98charmap%E2%80%99-codec-can%E2%80%99t-encode-character)
+  - [Case 2.  ‘python’ is not recognized as an internal or external command](#case-2--%E2%80%98python%E2%80%99-is-not-recognized-as-an-internal-or-external-command)
+  - [The MIT License (MIT)](#the-mit-license-mit)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 Windows Setup Guide
 ====================================
 
