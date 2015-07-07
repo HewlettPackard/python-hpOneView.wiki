@@ -1,3 +1,41 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [﻿HP OneView Python LAB](#hp-oneview-python-lab)
+  - [Objectives](#objectives)
+  - [Description](#description)
+  - [Prerequisites](#prerequisites)
+- [Exercise 1: Validating Pre-Requisite Installation](#exercise-1-validating-pre-requisite-installation)
+  - [Description](#description-1)
+  - [Task 1. Validate Python version and connection to the HP OneView Appliance](#task-1-validate-python-version-and-connection-to-the-hp-oneview-appliance)
+  - [Task 2. Optional: examine the HP OneView user interface](#task-2-optional-examine-the-hp-oneview-user-interface)
+  - [Task 3. Locate the HP OneView Python Library and Example Scripts](#task-3-locate-the-hp-oneview-python-library-and-example-scripts)
+  - [Summary](#summary)
+- [Exercise 2: Automating HP OneView via scripting with the example Windows build batch file.](#exercise-2-automating-hp-oneview-via-scripting-with-the-example-windows-build-batch-file)
+  - [Description](#description-2)
+  - [Task 1. Edit build.bat using Notepad++](#task-1-edit-buildbat-using-notepad)
+- [Exercise 3: Using Individual Scripts](#exercise-3-using-individual-scripts)
+  - [Description](#description-3)
+  - [Task 2. Get a List of Enclosures that are Managed or Monitored by HP OneView](#task-2-get-a-list-of-enclosures-that-are-managed-or-monitored-by-hp-oneview)
+  - [Task 3. Remove the Monitored enclosure](#task-3-remove-the-monitored-enclosure)
+  - [Task 4. Add a DL360 Gen 9 as a managed device](#task-4-add-a-dl360-gen-9-as-a-managed-device)
+  - [Task 5. Add a DL380p Gen 8 as a monitored device](#task-5-add-a-dl380p-gen-8-as-a-monitored-device)
+  - [Summary](#summary-1)
+- [Exercise 4: Create a Server profile](#exercise-4-create-a-server-profile)
+  - [Description](#description-4)
+  - [Task 1. Execute the define-profile.py script help](#task-1-execute-the-define-profilepy-script-help)
+  - [Task 2. Use the define-profile.py script to create a DL server profile](#task-2-use-the-define-profilepy-script-to-create-a-dl-server-profile)
+  - [Task 3. Use the define-connection-list.py and define-profile.py scripts to create a BL server profile with Ethernet connections and boot from SAN FC connections](#task-3-use-the-define-connection-listpy-and-define-profilepy-scripts-to-create-a-bl-server-profile-with-ethernet-connections-and-boot-from-san-fc-connections)
+  - [Summary](#summary-2)
+- [Appendix A: Pre-Requisites installation](#appendix-a-pre-requisites-installation)
+  - [Task 2. Download and install the latest version of the Python library for HP OneVew.](#task-2-download-and-install-the-latest-version-of-the-python-library-for-hp-onevew)
+- [Appendix B: Troubleshooting](#appendix-b-troubleshooting)
+  - [Case 1. UnicodeEncodeError: ‘charmap’ codec can’t encode character](#case-1-unicodeencodeerror-%E2%80%98charmap%E2%80%99-codec-can%E2%80%99t-encode-character)
+- [The MIT License (MIT)](#the-mit-license-mit)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ﻿HP OneView Python LAB
 =====================
 
@@ -56,7 +94,7 @@ external interpreter see “Case 3” in the troubleshooting appendix.
 
 3. Change directories to the location where you unpacked the example Python library, you should see a list of the available scripts as shown below.
 
-* cd C:\Users\<UserName>\python-hpOneView\example\scripts:
+    * cd C:\Users\<UserName>\python-hpOneView\example\scripts:
 
     ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image2.png)
 
