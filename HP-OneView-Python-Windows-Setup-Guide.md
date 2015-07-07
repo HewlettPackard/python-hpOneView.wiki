@@ -1,4 +1,4 @@
-python-hpOneView Windows Setup Guide
+Windows Setup Guide
 ====================================
 
 Objectives
