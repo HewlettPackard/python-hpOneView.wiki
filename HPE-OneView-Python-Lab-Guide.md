@@ -31,7 +31,7 @@
 - [Appendix A: Pre-Requisites installation](#appendix-a-pre-requisites-installation)
   - [Task 2. Download and install the latest version of the Python library for HPE OneVew.](#task-2-download-and-install-the-latest-version-of-the-python-library-for-hpe-onevew)
 - [Appendix B: Troubleshooting](#appendix-b-troubleshooting)
-  - [Case 1. UnicodeEncodeError: ‘charmap’ codec can’t encode character](#case-1-unicodeencodeerror-%E2%80%98charmap%E2%80%99-codec-can%E2%80%99t-encode-character)
+  - [Case 1. UnicodeEncodeError: ‘charmap’ codec can’t encode character](#case-1-unicodeencodeerror-charmap-codec-cant-encode-character)
 - [The MIT License (MIT)](#the-mit-license-mit)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
