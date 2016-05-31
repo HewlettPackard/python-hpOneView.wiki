@@ -2,7 +2,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-- [﻿HPP OneView Python LAB](#hpe-oneview-python-lab)
+- [﻿HPE OneView Python LAB](#hpe-oneview-python-lab)
   - [Objectives](#objectives)
   - [Description](#description)
   - [Prerequisites](#prerequisites)
