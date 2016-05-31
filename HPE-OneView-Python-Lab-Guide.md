@@ -2,22 +2,22 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-- [﻿HP OneView Python LAB](#hp-oneview-python-lab)
+- [﻿HPP OneView Python LAB](#hpe-oneview-python-lab)
   - [Objectives](#objectives)
   - [Description](#description)
   - [Prerequisites](#prerequisites)
 - [Exercise 1: Validating Pre-Requisite Installation](#exercise-1-validating-pre-requisite-installation)
   - [Description](#description-1)
-  - [Task 1. Validate Python version and connection to the HP OneView Appliance](#task-1-validate-python-version-and-connection-to-the-hp-oneview-appliance)
-  - [Task 2. Optional: examine the HP OneView user interface](#task-2-optional-examine-the-hp-oneview-user-interface)
-  - [Task 3. Locate the HP OneView Python Library and Example Scripts](#task-3-locate-the-hp-oneview-python-library-and-example-scripts)
+  - [Task 1. Validate Python version and connection to the HPE OneView Appliance](#task-1-validate-python-version-and-connection-to-the-hpe-oneview-appliance)
+  - [Task 2. Optional: examine the HPE OneView user interface](#task-2-optional-examine-the-hpe-oneview-user-interface)
+  - [Task 3. Locate the HPE OneView Python Library and Example Scripts](#task-3-locate-the-hpe-oneview-python-library-and-example-scripts)
   - [Summary](#summary)
-- [Exercise 2: Automating HP OneView via scripting with the example Windows build batch file.](#exercise-2-automating-hp-oneview-via-scripting-with-the-example-windows-build-batch-file)
+- [Exercise 2: Automating HPE OneView via scripting with the example Windows build batch file.](#exercise-2-automating-hpe-oneview-via-scripting-with-the-example-windows-build-batch-file)
   - [Description](#description-2)
   - [Task 1. Edit build.bat using Notepad++](#task-1-edit-buildbat-using-notepad)
 - [Exercise 3: Using Individual Scripts](#exercise-3-using-individual-scripts)
   - [Description](#description-3)
-  - [Task 2. Get a List of Enclosures that are Managed or Monitored by HP OneView](#task-2-get-a-list-of-enclosures-that-are-managed-or-monitored-by-hp-oneview)
+  - [Task 2. Get a List of Enclosures that are Managed or Monitored by HPE OneView](#task-2-get-a-list-of-enclosures-that-are-managed-or-monitored-by-hpe-oneview)
   - [Task 3. Remove the Monitored enclosure](#task-3-remove-the-monitored-enclosure)
   - [Task 4. Add a DL360 Gen 9 as a managed device](#task-4-add-a-dl360-gen-9-as-a-managed-device)
   - [Task 5. Add a DL380p Gen 8 as a monitored device](#task-5-add-a-dl380p-gen-8-as-a-monitored-device)
@@ -29,29 +29,29 @@
   - [Task 3. Use the define-connection-list.py and define-profile.py scripts to create a BL server profile with Ethernet connections and boot from SAN FC connections](#task-3-use-the-define-connection-listpy-and-define-profilepy-scripts-to-create-a-bl-server-profile-with-ethernet-connections-and-boot-from-san-fc-connections)
   - [Summary](#summary-2)
 - [Appendix A: Pre-Requisites installation](#appendix-a-pre-requisites-installation)
-  - [Task 2. Download and install the latest version of the Python library for HP OneVew.](#task-2-download-and-install-the-latest-version-of-the-python-library-for-hp-onevew)
+  - [Task 2. Download and install the latest version of the Python library for HPE OneVew.](#task-2-download-and-install-the-latest-version-of-the-python-library-for-hpe-onevew)
 - [Appendix B: Troubleshooting](#appendix-b-troubleshooting)
   - [Case 1. UnicodeEncodeError: ‘charmap’ codec can’t encode character](#case-1-unicodeencodeerror-%E2%80%98charmap%E2%80%99-codec-can%E2%80%99t-encode-character)
 - [The MIT License (MIT)](#the-mit-license-mit)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-﻿HP OneView Python LAB
+﻿HPE OneView Python LAB
 =====================
 
 Objectives
 ----------
 
-This lab is designed to provide you with a basic understand of the HP OneView
+This lab is designed to provide you with a basic understand of the HPE OneView
 Python library and the example scripts.  After completing this lab, you will
 be able to identify and utilize the example scripts included with the OneView
-Python library to configure and support HP OneView environments.
+Python library to configure and support HPE OneView environments.
 
 Description
 -----------
 
-In this lab, you will utilize the HP OneView Appliance and the HP OneView
-Python library and sample scripts to configure HP OneView, networks,
+In this lab, you will utilize the HPE OneView Appliance and the HPE OneView
+Python library and sample scripts to configure HPE OneView, networks,
 Interconnects, server profiles and more.
 
 Prerequisites
@@ -59,7 +59,7 @@ Prerequisites
 
 It is expected that the following setup has been installed, prior to using this
 guide. NOTE: This guide was created for a use in a dedicated LAB environment
-with multiple hardware resources avaliable. If you are using this guide in your
+with multiple hardware resources available. If you are using this guide in your
 own environment you might not have the exact type of hardware that is described
 in the section. However, the example of the script usage should still be a valid
 reference point. Please see Appendix A in this Lab guide for additional
@@ -67,10 +67,10 @@ information.
 
 * Python 3.4.x installed and up to date
 * [Notepad++](https://notepad-plus-plus.org/) is installed
-* HP OneView Appliance running and configured for use
-* Hardware that can be managed and monitored by the appliance (HP C7000
+* HPE OneView Appliance running and configured for use
+* Hardware that can be managed and monitored by the appliance (HPE C7000
   Enclosure with Virtual Connect, ProLiant BL servers, ProLiant DL servers)
-* The HP OneView Python library has been downloaded from GitHub and install
+* The HPE OneView Python library has been downloaded from GitHub and install
 
 Exercise 1: Validating Pre-Requisite Installation
 =================================================
@@ -80,9 +80,9 @@ Description
 
 This lab will validate the correct version of Python is installed, the
 python-hpOneView library with example scripts is installed and that the
-example scripts can connect to the running HP OneView appliance.
+example scripts can connect to the running HPE OneView appliance.
 
-Task 1. Validate Python version and connection to the HP OneView Appliance
+Task 1. Validate Python version and connection to the HPE OneView Appliance
 --------------------------------------------------------------------------
 
 Open a command prompt and type python to validate that Python 3.4.x is
@@ -122,13 +122,13 @@ external interpreter see “Case 3” in the troubleshooting appendix.
 
         ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image5.png)
 
-Task 2. Optional: examine the HP OneView user interface
+Task 2. Optional: examine the HPE OneView user interface
 -------------------------------------------------------
 
-In this task, you access the HP OneView appliance from a browser and examine the
+In this task, you access the HPE OneView appliance from a browser and examine the
 user interface.
 
-1. Open a browser and specify the IP address or hostname of your HP OneView
+1. Open a browser and specify the IP address or hostname of your HPE OneView
    appliance.
 
     ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image6.png)
@@ -155,11 +155,11 @@ user interface.
 
 5. Click the Help icon.
 
-    You can browse help for this page, browse through the help guide, and access the HP OneView forum.
+    You can browse help for this page, browse through the help guide, and access the HPE OneView forum.
 
 
 
-6. Click HP OneView Forum.
+6. Click HPE OneView Forum.
 
     A second tab opens displaying various postings. Close the tab when done.
 
@@ -196,10 +196,10 @@ user interface.
 
     ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image16.png)
 
-Task 3. Locate the HP OneView Python Library and Example Scripts
+Task 3. Locate the HPE OneView Python Library and Example Scripts
 ----------------------------------------------------------------
 
-In this task, you will locate the HP OneView Python Library and example scripts.
+In this task, you will locate the HPE OneView Python Library and example scripts.
 
 1. Using Windows explorer, navigate to the python-hpOneView folder. At the top
    level there is a setup.py file that is used to install the python-hpOneView
@@ -227,7 +227,7 @@ In this task, you will locate the HP OneView Python Library and example scripts.
 4. The buid.bat file demonstrates how some of the example scripts can be used to
    stand up a OneView environment. At the top of the file there are a few
    variables that need to be defined to match the environment that is going to
-   be managed by HP OneView.
+   be managed by HPE OneView.
 
     ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image20.png)
 
@@ -237,7 +237,7 @@ In this task, you will locate the HP OneView Python Library and example scripts.
     using the define-ethernet-network.py example script. It does this with
     multiple calls to the script using a “for” loop. The important part to
     understand is that the define-ethernet-network.py script can be used to
-    define new networks in HP OneView. For example, to define an Ethernet
+    define new networks in HPE OneView. For example, to define an Ethernet
     network named VLAN-80 using a VLAN ID of 80:
 
     ```
@@ -261,7 +261,7 @@ In this task, you will locate the HP OneView Python Library and example scripts.
 
     ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image21.png)
 
-7. Use the web interface to access the networks section in HP OneView to see that the new network has been defined.
+7. Use the web interface to access the networks section in HPE OneView to see that the new network has been defined.
 
     ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image22.png)
 
@@ -272,16 +272,16 @@ Summary
 -------
 
 During this lab exercise, you examined the structure of the example scripts and
-used a script to define new networks in HP OneView.
+used a script to define new networks in HPE OneView.
 
-Exercise 2: Automating HP OneView via scripting with the example Windows build batch file.
+Exercise 2: Automating HPE OneView via scripting with the example Windows build batch file.
 ==========================================================================================
 
 Description
 -----------
 
 This lab will utilize the build.bat batch file to stand up a complete managed
-environment in HP OneView.
+environment in HPE OneView.
 
 Task 1. Edit build.bat using Notepad++
 --------------------------------------
@@ -324,11 +324,11 @@ Notepad++
 5. Running the bat file will take a while, make sure to watch the output to see
    the status of each of the steps.
 
-6. Use the HP OneView web interface to see each of the elements being added.
+6. Use the HPE OneView web interface to see each of the elements being added.
 
     ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image24.png)
 
-7. The HP OneView activity screen will show a live list of the activities
+7. The HPE OneView activity screen will show a live list of the activities
 
     ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image25.png)
 
@@ -340,7 +340,7 @@ Notepad++
     ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image26.png)
 
 9. NOTE: A second batch file name clean.bat is also included with the example
-   scripts. The clean.bat will **REMOVE EVERYTING** from the HP OneView
+   scripts. The clean.bat will **REMOVE EVERYTHING** from the HPE OneView
    appliance.  **DO NOT RUN** the clean.bat file as part of this lab.
 
 
@@ -378,7 +378,7 @@ enclosure in monitored mode.
 
     ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image28.png)
 
-Task 2. Get a List of Enclosures that are Managed or Monitored by HP OneView
+Task 2. Get a List of Enclosures that are Managed or Monitored by HPE OneView
 ----------------------------------------------------------------------------
 
 1. From the command prompt in the example scripts directory run the
@@ -432,10 +432,10 @@ During this lab exercise, you executed the add-enclosure.py script.  This script
 imported a C7000 Enclosure and associated systems as monitored devices. The
 add-enclosure.py script can be used to add a c7000 Enclosure as either a Managed
 or a Monitored device. You also used the get-enclosure.py scrip to get a report
-to the enclosures that have been imported into HP OneView.  Next, you used the
-del-enclosure.py script to remove an enclosure from HP OneView.  Finally, you
+to the enclosures that have been imported into HPE OneView.  Next, you used the
+del-enclosure.py script to remove an enclosure from HPE OneView.  Finally, you
 used the add-server.py script to import standalone/rack mount DL servers as both
-monitored and managed resources into HP OneView.
+monitored and managed resources into HPE OneView.
 
 Exercise 4: Create a Server profile
 ===================================
@@ -467,9 +467,9 @@ Task 2. Use the define-profile.py script to create a DL server profile
    the managed DL360 Gen 9 that was imported in Exercise 3 Task 4. The profile
    will manage the firmware using the SPP from Nov 2014 (you can use the
    get-spp.py script to get a list of the SPP’s that have been uploaded to the
-   HP OneView appliance) .
+   HPE OneView appliance) .
 
-2. Create the server profile in HP OneView using define-profile.py script
+2. Create the server profile in HPE OneView using define-profile.py script
 
     * Profile name: ESX1
     * iLO IP: <iLO IP>
@@ -500,7 +500,7 @@ Task 3. Use the define-connection-list.py and define-profile.py scripts to creat
    sets will bring down all of our VLANs to our host and the FC will provide our
    storage connectivity and the ability to boot from SAN.
 
-3. Create the server profile in HP OneView using define-connection-list.py, the exact commands are (4 individual, single lines):
+3. Create the server profile in HPE OneView using define-connection-list.py, the exact commands are (4 individual, single lines):
     ```
     python define-connection-list.py -a <host> -u Administrator -p HP1nvent -n "Prod-A" -net "Production-A" -func Ethernet -gbps 6 -cl connection.lst -i 1 -ns
     python define-connection-list.py -a <host> -u Administrator -p HP1nvent -n "Prod-B" -net "Production-B" -func Ethernet -gbps 6 -cl connection.lst -i 2 -ns -app
@@ -527,7 +527,7 @@ Task 3. Use the define-connection-list.py and define-profile.py scripts to creat
    boot LUN that is unique to each host and a connection to the existing
    “datastore1” share LUN.
 
-7. Create the server profile in HP OneView using “define-san-storage-list.py,
+7. Create the server profile in HPE OneView using “define-san-storage-list.py,
    the exact commands are:
     ```
     python define-san-storage-list.py -a <host> -u Administrator -p HP1nvent -o VMware -n boot3 -sl san.lst -cl connection.lst
@@ -538,7 +538,7 @@ Task 3. Use the define-connection-list.py and define-profile.py scripts to creat
    “define-profile.py” script.  You will use the script to create a profile on
    the BL460c Gen 8 in Enclosure 1 Bay 3 was imported via the build.bat.
 
-9. Create the server profile in HP OneView using define-profile.py script
+9. Create the server profile in HPE OneView using define-profile.py script
 
     * Profile name: Profile-Enc1Bay3
     * Server name: “Encl1, bay 3”
@@ -569,10 +569,10 @@ Task 1. Install version 3.4.x of the Python Interpreter
 
     ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/lab_guide/image38.png)
 
-Task 2. Download and install the latest version of the Python library for HP OneVew.
+Task 2. Download and install the latest version of the Python library for HPE OneVew.
 ------------------------------------------------------------------------------------
 
-1. Download the latest version of the Python library for HP OneView from GitHub.
+1. Download the latest version of the Python library for HPE OneView from GitHub.
    When you download from this URL the current top of tree source will be
    downloaded. In other words if you download the file today and download it
    again tomorrow it may be different:
