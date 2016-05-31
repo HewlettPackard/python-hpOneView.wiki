@@ -8,7 +8,7 @@
 - [Exercise 1: Install the Required Components](#exercise-1-install-the-required-components)
   - [Description](#description-1)
   - [Task 1. Install version 3.4.x of the Python Interpreter](#task-1-install-version-34x-of-the-python-interpreter)
-  - [Task 2. Download and install the latest version of the Python library for HP OneVew.](#task-2-download-and-install-the-latest-version-of-the-python-library-for-hp-onevew)
+  - [Task 2. Download and install the latest version of the Python library for HPE OneVew.](#task-2-download-and-install-the-latest-version-of-the-python-library-for-hpe-onevew)
   - [Task 3. Validate Python version and connect to the Appliance](#task-3-validate-python-version-and-connect-to-the-appliance)
 - [Appendix A: Troubleshooting](#appendix-a-troubleshooting)
   - [Case 1. UnicodeEncodeError: ‘charmap’ codec can’t encode character](#case-1-unicodeencodeerror-%E2%80%98charmap%E2%80%99-codec-can%E2%80%99t-encode-character)
@@ -30,7 +30,7 @@ a Microsoft Windows environment.
 Description
 -----------
 
-In this guide, you will install the necessary components to utilize the HP
+In this guide, you will install the necessary components to utilize the HPE
 OneView Appliance with the OneView Python libraries.
 
 Exercise 1: Install the Required Components
@@ -40,7 +40,7 @@ Description
 -----------
 
 In this section you will install Python, validate that the correct version of
-Python is installed, verify that Python is in the system path and that the HP
+Python is installed, verify that Python is in the system path and that the HPE
 OneView appliance is installed and ready for use.
 
 Task 1. Install version 3.4.x of the Python Interpreter
@@ -54,10 +54,10 @@ Task 1. Install version 3.4.x of the Python Interpreter
 
 ![Windows Python Setup Screen](https://github.com/troyhebe/python-hpOneView-wiki-images/blob/master/windows_install/python_3.4.3_setup.png)
 
-Task 2. Download and install the latest version of the Python library for HP OneVew.
+Task 2. Download and install the latest version of the Python library for HPE OneVew.
 ------------------------------------------------------------------------------------
 
-1. Download the latest version of the Python library for HP OneView from GitHub. When you download from this URL the current top of tree source will be downloaded. In other words if you download the file today and download it again tomorrow it may be different:
+1. Download the latest version of the Python library for HPE OneView from GitHub. When you download from this URL the current top of tree source will be downloaded. In other words if you download the file today and download it again tomorrow it may be different:
 
     [https://github.com/HewlettPackard/python-hpOneView/archive/master.zip](https://github.com/HewlettPackard/python-hpOneView/archive/master.zip)
 
