@@ -190,7 +190,7 @@
 |<sub>/rest/server-profiles/{id}</sub>                                                    |GET       | :white_check_mark:   |
 |<sub>/rest/server-profiles/{id}</sub>                                                    |PUT       | :white_check_mark:   |
 |<sub>/rest/server-profiles/{id}</sub>                                                    |DELETE    | :white_check_mark:   |
-|<sub>/rest/server-profiles/{id}</sub>                                                    |PATCH     |:o:                   |
+|<sub>/rest/server-profiles/{id}</sub>                                                    |PATCH     | :white_check_mark:   |
 |<sub>/rest/server-profiles/{id}/compliance-preview</sub>                                 |GET       |:o:                   |
 |<sub>/rest/server-profiles/{id}/messages</sub>                                           |GET       |:o:                   |
 |<sub>/rest/server-profiles/{id}/transformation</sub>                                     |GET       |:o:                   |
