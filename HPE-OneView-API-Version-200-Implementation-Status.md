@@ -301,3 +301,30 @@
 |<sub>/rest/metrics/capability</sub>                                                      | GET      | :white_check_mark:   |
 |<sub>/rest/metrics/configuration</sub>                                                   | GET      | :white_check_mark:   |
 |<sub>/rest/metrics/configuration</sub>                                                   | PUT      | :white_check_mark:   |
+|     **Id Pools vMAC Range**                                                                                               |
+|<sub>/rest/id-pools/vmac/ranges</sub>                                                    | POST     | :white_check_mark:   |
+|<sub>/rest/id-pools/vmac/ranges/{id}</sub>                                               | GET      | :white_check_mark:   |
+|<sub>/rest/id-pools/vmac/ranges/{id}</sub>                                               | PUT      | :white_check_mark:   |
+|<sub>/rest/id-pools/vmac/ranges/{id}</sub>                                               | DELETE   | :white_check_mark:   |
+|<sub>/rest/id-pools/vmac/ranges/{id}/allocated-fragments</sub>                           | GET      | :white_check_mark:   |
+|<sub>/rest/id-pools/vmac/ranges/{id}/allocator</sub>                                     |PUT       | :white_check_mark:   |
+|<sub>/rest/id-pools/vmac/ranges/{id}/collector</sub>                                     | PUT      | :white_check_mark:   |
+|<sub>/rest/id-pools/vmac/ranges/{id}/free-fragments</sub>                                | GET      | :white_check_mark:   |
+|     **Id Pools vSN Range**                                                                                                |
+|<sub>/rest/id-pools/vsn/ranges</sub>                                                     | POST     | :white_check_mark:   |
+|<sub>/rest/id-pools/vsn/ranges/{id}</sub>                                                | GET      | :white_check_mark:   |
+|<sub>/rest/id-pools/vsn/ranges/{id}</sub>                                                | PUT      | :white_check_mark:   |
+|<sub>/rest/id-pools/vsn/ranges/{id}</sub>                                                | DELETE   | :white_check_mark:   |
+|<sub>/rest/id-pools/vsn/ranges/{id}/allocated-fragments</sub>                            | GET      | :white_check_mark:   |
+|<sub>/rest/id-pools/vsn/ranges/{id}/allocator</sub>                                      |PUT       | :white_check_mark:   |
+|<sub>/rest/id-pools/vsn/ranges/{id}/collector</sub>                                      | PUT      | :white_check_mark:   |
+|<sub>/rest/id-pools/vsn/ranges/{id}/free-fragments</sub>                                 | GET      | :white_check_mark:   |
+|     **Id Pools vWWN Range**                                                                                               |
+|<sub>/rest/id-pools/vwwn/ranges</sub>                                                    | POST     | :white_check_mark:   |
+|<sub>/rest/id-pools/vwwn/ranges/{id}</sub>                                               | GET      | :white_check_mark:   |
+|<sub>/rest/id-pools/vwwn/ranges/{id}</sub>                                               | PUT      | :white_check_mark:   |
+|<sub>/rest/id-pools/vwwn/ranges/{id}</sub>                                               | DELETE   | :white_check_mark:   |
+|<sub>/rest/id-pools/vwwn/ranges/{id}/allocated-fragments</sub>                           | GET      | :white_check_mark:   |
+|<sub>/rest/id-pools/vwwn/ranges/{id}/allocator</sub>                                     |PUT       | :white_check_mark:   |
+|<sub>/rest/id-pools/vwwn/ranges/{id}/collector</sub>                                     | PUT      | :white_check_mark:   |
+|<sub>/rest/id-pools/vwwn/ranges/{id}/free-fragments</sub>                                | GET      | :white_check_mark:   |
