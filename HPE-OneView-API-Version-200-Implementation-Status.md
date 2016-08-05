@@ -290,7 +290,7 @@
 |<sub>/rest/fc-sans/device-managers/{id}</sub>                                            | PUT      |:o:                   |
 |<sub>/rest/fc-sans/device-managers/{id}</sub>                                            | DELETE   |:o:                   |
 |<sub>/rest/fc-sans/providers/{id}/device-managers</sub>                                  | POST     |:o:                   |
-|     **SAN Managers**                                                                                                      |
+|     **Managed SAN**                                                                                                      |
 |<sub>/rest/fc-sans/managed-sans</sub>                                                    | GET      |:o:                   |
 |<sub>/rest/fc-sans/managed-sans/{id}</sub>                                               | GET      |:o:                   |
 |<sub>/rest/fc-sans/managed-sans/{id}</sub>                                               | PUT      |:o:                   |
