@@ -186,14 +186,14 @@
 |<sub>/rest/server-profiles/available-servers</sub>                                       |GET       |:o:                   |
 |<sub>/rest/server-profiles/available-storage-systems</sub>                               |GET       |:o:                   |
 |<sub>/rest/server-profiles/available-targets</sub>                                       |GET       |:o:                   |
-|<sub>/rest/server-profiles/profile-ports</sub>                                           |GET       |:o:                   |
+|<sub>/rest/server-profiles/profile-ports</sub>                                           |GET       | :white_check_mark:   |
 |<sub>/rest/server-profiles/{id}</sub>                                                    |GET       | :white_check_mark:   |
 |<sub>/rest/server-profiles/{id}</sub>                                                    |PUT       | :white_check_mark:   |
 |<sub>/rest/server-profiles/{id}</sub>                                                    |DELETE    | :white_check_mark:   |
 |<sub>/rest/server-profiles/{id}</sub>                                                    |PATCH     | :white_check_mark:   |
-|<sub>/rest/server-profiles/{id}/compliance-preview</sub>                                 |GET       |:o:                   |
-|<sub>/rest/server-profiles/{id}/messages</sub>                                           |GET       |:o:                   |
-|<sub>/rest/server-profiles/{id}/transformation</sub>                                     |GET       |:o:                   |
+|<sub>/rest/server-profiles/{id}/compliance-preview</sub>                                 |GET       | :white_check_mark:   |
+|<sub>/rest/server-profiles/{id}/messages</sub>                                           |GET       | :white_check_mark:   |
+|<sub>/rest/server-profiles/{id}/transformation</sub>                                     |GET       | :white_check_mark:   |
 |     **Connection Template**                                                                                               |
 |<sub>/rest/connection-templates</sub>                                                    |GET       | :white_check_mark:   |
 |<sub>/rest/connection-templates/defaultConnectionTemplate</sub>                          |GET       | :white_check_mark:   |
