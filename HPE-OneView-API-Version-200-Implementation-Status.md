@@ -181,11 +181,11 @@
 |     **Server Profile**                                                                                                    |
 |<sub>/rest/server-profiles</sub>                                                         |GET       | :white_check_mark:   |
 |<sub>/rest/server-profiles</sub>                                                         |POST      | :white_check_mark:   |
-|<sub>/rest/server-profiles</sub>                                                         |DELETE    |:o:                   |
-|<sub>/rest/server-profiles/available-networks</sub>                                      |GET       |:o:                   |
-|<sub>/rest/server-profiles/available-servers</sub>                                       |GET       |:o:                   |
-|<sub>/rest/server-profiles/available-storage-systems</sub>                               |GET       |:o:                   |
-|<sub>/rest/server-profiles/available-targets</sub>                                       |GET       |:o:                   |
+|<sub>/rest/server-profiles</sub>                                                         |DELETE    | :white_check_mark:     |
+|<sub>/rest/server-profiles/available-networks</sub>                                      |GET       | :white_check_mark:    |
+|<sub>/rest/server-profiles/available-servers</sub>                                       |GET       | :white_check_mark:   |
+|<sub>/rest/server-profiles/available-storage-systems</sub>                               |GET       | :white_check_mark:   |
+|<sub>/rest/server-profiles/available-targets</sub>                                       |GET       | :white_check_mark:    |
 |<sub>/rest/server-profiles/profile-ports</sub>                                           |GET       | :white_check_mark:   |
 |<sub>/rest/server-profiles/{id}</sub>                                                    |GET       | :white_check_mark:   |
 |<sub>/rest/server-profiles/{id}</sub>                                                    |PUT       | :white_check_mark:   |
@@ -285,11 +285,11 @@
 |<sub>/rest/unmanaged-devices/{id}</sub>                                                  | DELETE   |:o:                   |
 |<sub>/rest/unmanaged-devices/{id}/environmentalConfiguration</sub>                       | GET      |:o:                   |
 |     **SAN Managers**                                                                                                      |
-|<sub>/rest/fc-sans/device-managers</sub>                                                 | GET      |:o:                   |
-|<sub>/rest/fc-sans/device-managers/{id}</sub>                                            | GET      |:o:                   |
-|<sub>/rest/fc-sans/device-managers/{id}</sub>                                            | PUT      |:o:                   |
+|<sub>/rest/fc-sans/device-managers</sub>                                                 | GET      | :white_check_mark:    |
+|<sub>/rest/fc-sans/device-managers/{id}</sub>                                            | GET      | :white_check_mark:   |
+|<sub>/rest/fc-sans/device-managers/{id}</sub>                                            | PUT      | :white_check_mark:   |
 |<sub>/rest/fc-sans/device-managers/{id}</sub>                                            | DELETE   |:o:                   |
-|<sub>/rest/fc-sans/providers/{id}/device-managers</sub>                                  | POST     |:o:                   |
+|<sub>/rest/fc-sans/providers/{id}/device-managers</sub>                                  | POST     | :white_check_mark:    |
 |     **Managed SAN**                                                                                                      |
 |<sub>/rest/fc-sans/managed-sans</sub>                                                    | GET      |:o:                   |
 |<sub>/rest/fc-sans/managed-sans/{id}</sub>                                               | GET      |:o:                   |
