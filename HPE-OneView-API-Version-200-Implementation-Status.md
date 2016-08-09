@@ -297,6 +297,8 @@
 |<sub>/rest/fc-sans/managed-sans/{id}/endpoints</sub>                                     | GET      |:o:                   |
 |<sub>/rest/fc-sans/managed-sans/{id}/endpoints</sub>                                     | POST     |:o:                   |
 |<sub>/rest/fc-sans/managed-sans/{id}/issues</sub>                                        | POST     |:o:                   |
+|     **Endpoints**                                                                                                       |
+|<sub>/rest/fc-sans/endpoints</sub>                                                       | GET      | :white_check_mark:   |
 |     **Metric Streaming**                                                                                                  |
 |<sub>/rest/metrics/capability</sub>                                                      | GET      | :white_check_mark:   |
 |<sub>/rest/metrics/configuration</sub>                                                   | GET      | :white_check_mark:   |
