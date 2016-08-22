@@ -254,19 +254,19 @@
 |<sub>/rest/datacenters/{id}</sub>                                                        | DELETE   | :white_check_mark:   |
 |<sub>/rest/datacenters/{id}/visualContent</sub>                                          | GET      | :white_check_mark:   |
 |     **Power Device**                                                                                                      |
-|<sub>/rest/power-devices</sub>                                                           | GET      |:o:                   |
-|<sub>/rest/power-devices</sub>                                                           | POST     |:o:                   |
-|<sub>/rest/power-devices</sub>                                                           | DELETE   |:o:                   |
-|<sub>/rest/power-devices/discover</sub>                                                  | POST     |:o:                   |
-|<sub>/rest/power-devices/{id}</sub>                                                      | GET      |:o:                   |
-|<sub>/rest/power-devices/{id}</sub>                                                      | PUT      |:o:                   |
-|<sub>/rest/power-devices/{id}</sub>                                                      | DELETE   |:o:                   |
-|<sub>/rest/power-devices/{id}/powerState</sub>                                           | GET      |:o:                   |
-|<sub>/rest/power-devices/{id}/powerState</sub>                                           | PUT      |:o:                   |
-|<sub>/rest/power-devices/{id}/refreshState</sub>                                         | PUT      |:o:                   |
-|<sub>/rest/power-devices/{id}/synchronous</sub>                                          | DELETE   |:o:                   |
-|<sub>/rest/power-devices/{id}/uidState</sub>                                             | GET      |:o:                   |
-|<sub>/rest/power-devices/{id}/uidState</sub>                                             | PUT      |:o:                   |
+|<sub>/rest/power-devices</sub>                                                           | GET      | :white_check_mark:   |
+|<sub>/rest/power-devices</sub>                                                           | POST     | :white_check_mark:   |
+|<sub>/rest/power-devices</sub>                                                           | DELETE   | :white_check_mark:   |
+|<sub>/rest/power-devices/discover</sub>                                                  | POST     | :white_check_mark:   |
+|<sub>/rest/power-devices/{id}</sub>                                                      | GET      | :white_check_mark:   |
+|<sub>/rest/power-devices/{id}</sub>                                                      | PUT      | :white_check_mark:   |
+|<sub>/rest/power-devices/{id}</sub>                                                      | DELETE   | :white_check_mark:   |
+|<sub>/rest/power-devices/{id}/powerState</sub>                                           | GET      | :white_check_mark:   |
+|<sub>/rest/power-devices/{id}/powerState</sub>                                           | PUT      | :white_check_mark:   |
+|<sub>/rest/power-devices/{id}/refreshState</sub>                                         | PUT      | :white_check_mark:   |
+|<sub>/rest/power-devices/{id}/synchronous</sub>                                          | DELETE   | :white_check_mark:   |
+|<sub>/rest/power-devices/{id}/uidState</sub>                                             | GET      | :white_check_mark:   |
+|<sub>/rest/power-devices/{id}/uidState</sub>                                             | PUT      | :white_check_mark:   |
 |<sub>/rest/power-devices/{id}/utilization</sub>                                          | GET      | :white_check_mark:   |
 |     **Rack**                                                                                                              |
 |<sub>/rest/racks</sub>                                                                   | GET      | :white_check_mark:   |
@@ -285,19 +285,19 @@
 |<sub>/rest/unmanaged-devices/{id}</sub>                                                  | DELETE   |:o:                   |
 |<sub>/rest/unmanaged-devices/{id}/environmentalConfiguration</sub>                       | GET      |:o:                   |
 |     **SAN Managers**                                                                                                      |
-|<sub>/rest/fc-sans/device-managers</sub>                                                 | GET      | :white_check_mark:    |
+|<sub>/rest/fc-sans/device-managers</sub>                                                 | GET      | :white_check_mark:   |
 |<sub>/rest/fc-sans/device-managers/{id}</sub>                                            | GET      | :white_check_mark:   |
 |<sub>/rest/fc-sans/device-managers/{id}</sub>                                            | PUT      | :white_check_mark:   |
-|<sub>/rest/fc-sans/device-managers/{id}</sub>                                            | DELETE   |:o:                   |
-|<sub>/rest/fc-sans/providers/{id}/device-managers</sub>                                  | POST     | :white_check_mark:    |
-|     **Managed SAN**                                                                                                      |
-|<sub>/rest/fc-sans/managed-sans</sub>                                                    | GET      |:o:                   |
-|<sub>/rest/fc-sans/managed-sans/{id}</sub>                                               | GET      |:o:                   |
-|<sub>/rest/fc-sans/managed-sans/{id}</sub>                                               | PUT      |:o:                   |
-|<sub>/rest/fc-sans/managed-sans/{id}/endpoints</sub>                                     | GET      |:o:                   |
-|<sub>/rest/fc-sans/managed-sans/{id}/endpoints</sub>                                     | POST     |:o:                   |
-|<sub>/rest/fc-sans/managed-sans/{id}/issues</sub>                                        | POST     |:o:                   |
-|     **Endpoints**                                                                                                       |
+|<sub>/rest/fc-sans/device-managers/{id}</sub>                                            | DELETE   | :white_check_mark:   |
+|<sub>/rest/fc-sans/providers/{id}/device-managers</sub>                                  | POST     | :white_check_mark:   |
+|     **Managed SAN**                                                                                                       |
+|<sub>/rest/fc-sans/managed-sans</sub>                                                    | GET      | :white_check_mark:   |
+|<sub>/rest/fc-sans/managed-sans/{id}</sub>                                               | GET      | :white_check_mark:   |
+|<sub>/rest/fc-sans/managed-sans/{id}</sub>                                               | PUT      | :white_check_mark:   |
+|<sub>/rest/fc-sans/managed-sans/{id}/endpoints</sub>                                     | GET      | :white_check_mark:   |
+|<sub>/rest/fc-sans/managed-sans/{id}/endpoints</sub>                                     | POST     | :white_check_mark:   |
+|<sub>/rest/fc-sans/managed-sans/{id}/issues</sub>                                        | POST     | :white_check_mark:   |
+|     **Endpoints**                                                                                                         |
 |<sub>/rest/fc-sans/endpoints</sub>                                                       | GET      | :white_check_mark:   |
 |     **Metric Streaming**                                                                                                  |
 |<sub>/rest/metrics/capability</sub>                                                      | GET      | :white_check_mark:   |
