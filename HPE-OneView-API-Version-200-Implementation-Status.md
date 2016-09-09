@@ -277,13 +277,13 @@
 |<sub>/rest/racks/{id}</sub>                                                              | DELETE   | :white_check_mark:   |
 |<sub>/rest/racks/{id}/deviceTopology</sub>                                               | GET      | :white_check_mark:   |
 |     **Unmanaged Device**                                                                                                  |
-|<sub>/rest/unmanaged-devices</sub>                                                       | GET      |:o:                   |
-|<sub>/rest/unmanaged-devices</sub>                                                       | POST     |:o:                   |
-|<sub>/rest/unmanaged-devices</sub>                                                       | DELETE   |:o:                   |
-|<sub>/rest/unmanaged-devices/{id}</sub>                                                  | GET      |:o:                   |
-|<sub>/rest/unmanaged-devices/{id}</sub>                                                  | PUT      |:o:                   |
-|<sub>/rest/unmanaged-devices/{id}</sub>                                                  | DELETE   |:o:                   |
-|<sub>/rest/unmanaged-devices/{id}/environmentalConfiguration</sub>                       | GET      |:o:                   |
+|<sub>/rest/unmanaged-devices</sub>                                                       | GET      | :white_check_mark:   |
+|<sub>/rest/unmanaged-devices</sub>                                                       | POST     | :white_check_mark:   |
+|<sub>/rest/unmanaged-devices</sub>                                                       | DELETE   | :white_check_mark:   |
+|<sub>/rest/unmanaged-devices/{id}</sub>                                                  | GET      | :white_check_mark:   |
+|<sub>/rest/unmanaged-devices/{id}</sub>                                                  | PUT      | :white_check_mark:   |
+|<sub>/rest/unmanaged-devices/{id}</sub>                                                  | DELETE   | :white_check_mark:   |
+|<sub>/rest/unmanaged-devices/{id}/environmentalConfiguration</sub>                       | GET      | :white_check_mark:   |
 |     **SAN Managers**                                                                                                      |
 |<sub>/rest/fc-sans/device-managers</sub>                                                 | GET      | :white_check_mark:   |
 |<sub>/rest/fc-sans/device-managers/{id}</sub>                                            | GET      | :white_check_mark:   |
