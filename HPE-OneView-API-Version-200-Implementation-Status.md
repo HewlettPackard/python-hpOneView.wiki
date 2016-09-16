@@ -271,7 +271,7 @@
 |     **Rack**                                                                                                              |
 |<sub>/rest/racks</sub>                                                                   | GET      | :white_check_mark:   |
 |<sub>/rest/racks</sub>                                                                   | POST     | :white_check_mark:   |
-|<sub>/rest/racks</sub>                                                                   | DELETE   |:o:                   |
+|<sub>/rest/racks</sub>                                                                   | DELETE   |:white_check_mark:  |
 |<sub>/rest/racks/{id}</sub>                                                              | GET      | :white_check_mark:   |
 |<sub>/rest/racks/{id}</sub>                                                              | PUT      | :white_check_mark:   |
 |<sub>/rest/racks/{id}</sub>                                                              | DELETE   | :white_check_mark:   |
