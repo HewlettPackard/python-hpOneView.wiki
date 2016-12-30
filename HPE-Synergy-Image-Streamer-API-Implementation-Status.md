@@ -22,3 +22,6 @@
 |<sub> /rest/deployment-plans/{id} </sub>                                  | GET              | :white_check_mark: | 
 |<sub> /rest/deployment-plans/{id} </sub>                                  | PUT              | :white_check_mark: | 
 |<sub> /rest/deployment-plans/{id} </sub>                                  | DELETE           | :white_check_mark: | 
+|     **Deployment Groups**                                                                                        |
+|<sub> /rest/deployment-groups</sub>                                       | GET              | :white_check_mark: | 
+|<sub> /rest/deployment-groups/{id}</sub>                                  | GET              | :white_check_mark: |
