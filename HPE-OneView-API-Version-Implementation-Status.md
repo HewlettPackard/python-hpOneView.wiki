@@ -201,12 +201,81 @@
 |<sub>/rest/network-sets/{id}</sub>                                                       | PUT      | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/network-sets/{id}</sub>                                                       | DELETE   | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/network-sets/{id}/withoutEthernet</sub>                                       | GET      | :white_check_mark:   | :white_check_mark:   |
-|     **Uplink Sets**                                                                                                                              |
-|<sub>/rest/uplink-sets</sub>                                                             | GET      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/uplink-sets</sub>                                                             | POST     | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/uplink-sets/{id}</sub>                                                        | GET      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/uplink-sets/{id}</sub>                                                        | PUT      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/uplink-sets/{id}</sub>                                                        | DELETE   | :white_check_mark:   | :white_check_mark:   |
+|     **OS Deployment Plans**                                                                                                                      |
+|<sub>/rest/os-deployment-plans/</sub>                                                    | GET      | :heavy_minus_sign:   | :white_check_mark:   |
+|<sub>/rest/os-deployment-plans/{id}</sub>                                                | GET      | :heavy_minus_sign:   | :white_check_mark:   |
+|     **Power Device**                                                                                                                             |
+|<sub>/rest/power-devices</sub>                                                           | GET      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/power-devices</sub>                                                           | POST     | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/power-devices</sub>                                                           | DELETE   | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/power-devices/discover</sub>                                                  | POST     | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/power-devices/{id}</sub>                                                      | GET      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/power-devices/{id}</sub>                                                      | PUT      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/power-devices/{id}</sub>                                                      | DELETE   | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/power-devices/{id}/powerState</sub>                                           | GET      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/power-devices/{id}/powerState</sub>                                           | PUT      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/power-devices/{id}/refreshState</sub>                                         | PUT      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/power-devices/{id}/synchronous</sub>                                          | DELETE   | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/power-devices/{id}/uidState</sub>                                             | GET      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/power-devices/{id}/uidState</sub>                                             | PUT      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/power-devices/{id}/utilization</sub>                                          | GET      | :white_check_mark:   | :white_check_mark:   |
+|     **Rack**                                                                                                                                     |
+|<sub>/rest/racks</sub>                                                                   | GET      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/racks</sub>                                                                   | POST     | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/racks</sub>                                                                   | DELETE   | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/racks/{id}</sub>                                                              | GET      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/racks/{id}</sub>                                                              | PUT      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/racks/{id}</sub>                                                              | DELETE   | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/racks/{id}/deviceTopology</sub>                                               | GET      | :white_check_mark:   | :white_check_mark:   |
+|     **SAN Managers**                                                                                                                             |
+|<sub>/rest/fc-sans/device-managers</sub>                                                 | GET      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/fc-sans/device-managers/{id}</sub>                                            | GET      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/fc-sans/device-managers/{id}</sub>                                            | PUT      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/fc-sans/device-managers/{id}</sub>                                            | DELETE   | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/fc-sans/providers/{id}/device-managers</sub>                                  | POST     | :white_check_mark:   | :white_check_mark:   |
+|     **Server Hardware**                                                                                                                          |
+|<sub>/rest/server-hardware</sub>                                                         | GET      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/server-hardware</sub>                                                         | POST     | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/server-hardware/{id}</sub>                                                    | GET      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/server-hardware/{id}</sub>                                                    | DELETE   | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/server-hardware/{id}/bios</sub>                                               | GET      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/server-hardware/{id}/environmentalConfiguration</sub>                         | GET      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/server-hardware/{id}/environmentalConfiguration</sub>                         | PUT      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/server-hardware/{id}/iloSsoUrl</sub>                                          | GET      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/server-hardware/{id}/javaRemoteConsole</sub>                                  | GET      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/server-hardware/{id}/mpFirmwareVersion</sub>                                  | PUT      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/server-hardware/{id}/powerSate</sub>                                          | PUT      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/server-hardware/{id}/refreshState</sub>                                       | PUT      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/server-hardware/{id}/remoteConsoleUrl</sub>                                   | GET      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/server-hardware/{id}/utilization</sub>                                        | GET      | :white_check_mark:   | :white_check_mark:   |
+|     **Server Hardware Type**                                                                                                                     |
+|<sub>/rest/server-hardware-types</sub>                                                   | GET      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/server-hardware-types/{id}</sub>                                              | GET      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/server-hardware-types/{id}</sub>                                              | PUT      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/server-hardware-types/{id}</sub>                                              | DELETE   | :white_check_mark:   | :white_check_mark:   |
+|     **Server Profile**                                                                                                                           |
+|<sub>/rest/server-profiles</sub>                                                         |GET       | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/server-profiles</sub>                                                         |POST      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/server-profiles</sub>                                                         |DELETE    | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/server-profiles/available-networks</sub>                                      |GET       | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/server-profiles/available-servers</sub>                                       |GET       | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/server-profiles/available-storage-systems</sub>                               |GET       | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/server-profiles/available-targets</sub>                                       |GET       | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/server-profiles/profile-ports</sub>                                           |GET       | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/server-profiles/{id}</sub>                                                    |GET       | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/server-profiles/{id}</sub>                                                    |PUT       | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/server-profiles/{id}</sub>                                                    |DELETE    | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/server-profiles/{id}</sub>                                                    |PATCH     | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/server-profiles/{id}/compliance-preview</sub>                                 |GET       | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/server-profiles/{id}/messages</sub>                                           |GET       | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/server-profiles/{id}/transformation</sub>                                     |GET       | :white_check_mark:   | :white_check_mark:   |
+|     **Server Profile Template**                                                                                                                  |
+|<sub>/rest/server-profile-templates</sub>                                                |GET       |:white_check_mark:    | :white_check_mark:   |
+|<sub>/rest/server-profile-templates</sub>                                                |POST      |:white_check_mark:    | :white_check_mark:   |
+|<sub>/rest/server-profile-templates/{id}</sub>                                           |GET       |:white_check_mark:    | :white_check_mark:   |
+|<sub>/rest/server-profile-templates/{id}</sub>                                           |PUT       |:white_check_mark:    | :white_check_mark:   |
+|<sub>/rest/server-profile-templates/{id}</sub>                                           |DELETE    |:white_check_mark:    | :white_check_mark:   |
+|<sub>/rest/server-profile-templates/{id}/new-profile</sub>                               |GET       |:white_check_mark:    | :white_check_mark:   |
 |     **Storage Pools**                                                                                                                            |
 |<sub>/rest/storage-pools</sub>                                                           | GET      | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/storage-pools</sub>                                                           | POST     | :white_check_mark:   | :white_check_mark:   |
@@ -222,6 +291,13 @@
 |<sub>/rest/storage-systems/{id}</sub>                                                    | DELETE   | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/storage-systems/{id}/managedPorts</sub>                                       | GET      | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/storage-systems/{id}/managedPorts/{portId}</sub>                              | GET      | :white_check_mark:   | :white_check_mark:   |
+|     **Storage Volume Attachment**                                                                                                                |
+|<sub>/rest/storage-volume-attachments</sub>                                              | GET      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/storage-volume-attachments/{id}</sub>                                         | GET      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/storage-volume-attachments/repair</sub>                                       | GET      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/storage-volume-attachments/repair</sub>                                       | POST     | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/storage-volume-attachments/{id}/paths</sub>                                   | GET      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/storage-volume-attachments/{attachmentId)/paths/{id}</sub>                    | GET      | :white_check_mark:   | :white_check_mark:   |
 |     **Storage Volume Template**                                                                                                                  |
 |<sub>/rest/storage-volume-templates</sub>                                                | GET      | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/storage-volume-templates</sub>                                                | POST     | :white_check_mark:   | :white_check_mark:   |
@@ -252,90 +328,9 @@
 |     **Switch Type**                                                                                                                              |
 |<sub>/rest/switch-types</sub>                                                            | GET      | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/switch-types/{id}</sub>                                                       | GET      | :white_check_mark:   | :white_check_mark:   |
-|     **Server Profile Template**                                                                                                                  |
-|<sub>/rest/server-profile-templates</sub>                                                |GET       |:white_check_mark:    | :white_check_mark:   |
-|<sub>/rest/server-profile-templates</sub>                                                |POST      |:white_check_mark:    | :white_check_mark:   |
-|<sub>/rest/server-profile-templates/{id}</sub>                                           |GET       |:white_check_mark:    | :white_check_mark:   |
-|<sub>/rest/server-profile-templates/{id}</sub>                                           |PUT       |:white_check_mark:    | :white_check_mark:   |
-|<sub>/rest/server-profile-templates/{id}</sub>                                           |DELETE    |:white_check_mark:    | :white_check_mark:   |
-|<sub>/rest/server-profile-templates/{id}/new-profile</sub>                               |GET       |:white_check_mark:    | :white_check_mark:   |
-|     **Server Profile**                                                                                                                           |
-|<sub>/rest/server-profiles</sub>                                                         |GET       | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/server-profiles</sub>                                                         |POST      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/server-profiles</sub>                                                         |DELETE    | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/server-profiles/available-networks</sub>                                      |GET       | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/server-profiles/available-servers</sub>                                       |GET       | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/server-profiles/available-storage-systems</sub>                               |GET       | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/server-profiles/available-targets</sub>                                       |GET       | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/server-profiles/profile-ports</sub>                                           |GET       | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/server-profiles/{id}</sub>                                                    |GET       | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/server-profiles/{id}</sub>                                                    |PUT       | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/server-profiles/{id}</sub>                                                    |DELETE    | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/server-profiles/{id}</sub>                                                    |PATCH     | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/server-profiles/{id}/compliance-preview</sub>                                 |GET       | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/server-profiles/{id}/messages</sub>                                           |GET       | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/server-profiles/{id}/transformation</sub>                                     |GET       | :white_check_mark:   | :white_check_mark:   |
 |     **Task**                                                                                                                                     |
 |<sub>/rest/tasks</sub>                                                                   | GET      | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/tasks/{id}</sub>                                                              | GET      | :white_check_mark:   | :white_check_mark:   |
-|     **Storage Volume Attachment**                                                                                                                |
-|<sub>/rest/storage-volume-attachments</sub>                                              | GET      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/storage-volume-attachments/{id}</sub>                                         | GET      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/storage-volume-attachments/repair</sub>                                       | GET      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/storage-volume-attachments/repair</sub>                                       | POST     | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/storage-volume-attachments/{id}/paths</sub>                                   | GET      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/storage-volume-attachments/{attachmentId)/paths/{id}</sub>                    | GET      | :white_check_mark:   | :white_check_mark:   |
-|     **Server Hardware**                                                                                                                          |
-|<sub>/rest/server-hardware</sub>                                                         | GET      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/server-hardware</sub>                                                         | POST     | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/server-hardware/{id}</sub>                                                    | GET      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/server-hardware/{id}</sub>                                                    | DELETE   | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/server-hardware/{id}/bios</sub>                                               | GET      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/server-hardware/{id}/environmentalConfiguration</sub>                         | GET      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/server-hardware/{id}/environmentalConfiguration</sub>                         | PUT      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/server-hardware/{id}/iloSsoUrl</sub>                                          | GET      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/server-hardware/{id}/javaRemoteConsole</sub>                                  | GET      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/server-hardware/{id}/mpFirmwareVersion</sub>                                  | PUT      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/server-hardware/{id}/powerSate</sub>                                          | PUT      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/server-hardware/{id}/refreshState</sub>                                       | PUT      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/server-hardware/{id}/remoteConsoleUrl</sub>                                   | GET      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/server-hardware/{id}/utilization</sub>                                        | GET      | :white_check_mark:   | :white_check_mark:   |
-|     **Server Hardware Type**                                                                                                                     |
-|<sub>/rest/server-hardware-types</sub>                                                   | GET      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/server-hardware-types/{id}</sub>                                              | GET      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/server-hardware-types/{id}</sub>                                              | PUT      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/server-hardware-types/{id}</sub>                                              | DELETE   | :white_check_mark:   | :white_check_mark:   |
-|     **Datacenter**                                                                                                                               |
-|<sub>/rest/datacenters</sub>                                                             | GET      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/datacenters</sub>                                                             | POST     | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/datacenters</sub>                                                             | DELETE   | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/datacenters/{id}</sub>                                                        | GET      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/datacenters/{id}</sub>                                                        | PUT      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/datacenters/{id}</sub>                                                        | DELETE   | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/datacenters/{id}/visualContent</sub>                                          | GET      | :white_check_mark:   | :white_check_mark:   |
-|     **Power Device**                                                                                                                             |
-|<sub>/rest/power-devices</sub>                                                           | GET      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/power-devices</sub>                                                           | POST     | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/power-devices</sub>                                                           | DELETE   | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/power-devices/discover</sub>                                                  | POST     | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/power-devices/{id}</sub>                                                      | GET      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/power-devices/{id}</sub>                                                      | PUT      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/power-devices/{id}</sub>                                                      | DELETE   | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/power-devices/{id}/powerState</sub>                                           | GET      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/power-devices/{id}/powerState</sub>                                           | PUT      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/power-devices/{id}/refreshState</sub>                                         | PUT      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/power-devices/{id}/synchronous</sub>                                          | DELETE   | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/power-devices/{id}/uidState</sub>                                             | GET      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/power-devices/{id}/uidState</sub>                                             | PUT      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/power-devices/{id}/utilization</sub>                                          | GET      | :white_check_mark:   | :white_check_mark:   |
-|     **Rack**                                                                                                                                     |
-|<sub>/rest/racks</sub>                                                                   | GET      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/racks</sub>                                                                   | POST     | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/racks</sub>                                                                   | DELETE   | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/racks/{id}</sub>                                                              | GET      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/racks/{id}</sub>                                                              | PUT      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/racks/{id}</sub>                                                              | DELETE   | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/racks/{id}/deviceTopology</sub>                                               | GET      | :white_check_mark:   | :white_check_mark:   |
 |     **Unmanaged Device**                                                                                                                         |
 |<sub>/rest/unmanaged-devices</sub>                                                       | GET      | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/unmanaged-devices</sub>                                                       | POST     | :white_check_mark:   | :white_check_mark:   |
@@ -344,9 +339,9 @@
 |<sub>/rest/unmanaged-devices/{id}</sub>                                                  | PUT      | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/unmanaged-devices/{id}</sub>                                                  | DELETE   | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/unmanaged-devices/{id}/environmentalConfiguration</sub>                       | GET      | :white_check_mark:   | :white_check_mark:   |
-|     **SAN Managers**                                                                                                                             |
-|<sub>/rest/fc-sans/device-managers</sub>                                                 | GET      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/fc-sans/device-managers/{id}</sub>                                            | GET      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/fc-sans/device-managers/{id}</sub>                                            | PUT      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/fc-sans/device-managers/{id}</sub>                                            | DELETE   | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/fc-sans/providers/{id}/device-managers</sub>                                  | POST     | :white_check_mark:   | :white_check_mark:   |
+|     **Uplink Sets**                                                                                                                              |
+|<sub>/rest/uplink-sets</sub>                                                             | GET      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/uplink-sets</sub>                                                             | POST     | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/uplink-sets/{id}</sub>                                                        | GET      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/uplink-sets/{id}</sub>                                                        | PUT      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/uplink-sets/{id}</sub>                                                        | DELETE   | :white_check_mark:   | :white_check_mark:   |
