@@ -147,7 +147,6 @@
 |<sub>/rest/labels/resources/**</sub>                                                     | PUT      | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/labels/resources/**</sub>                                                     | DELETE   | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/labels/resources/{id}</sub>                                                   | GET      | :white_check_mark:   | :white_check_mark:   |
-
 |     **Logical Downlink**                                                                                                                         |
 |<sub>/rest/logical-downlinks</sub>                                                       |GET       | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/logical-downlinks/withoutEthernet</sub>                                       |GET       | :white_check_mark:   | :white_check_mark:   |
