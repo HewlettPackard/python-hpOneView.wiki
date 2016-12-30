@@ -1,3 +1,11 @@
+***Legend***
+
+| Item | Meaning |
+| ------------------ | --------------------------------------------- |
+| :o:  | Endpoint not implemented in the Python SDK (yet) |
+| :white_check_mark: | Endpoint implemented in the Python SDK :tada: |
+| :heavy_minus_sign: | Endpoint not available for this API Version | 
+
 | Endpoint                                                                                | Verb     | V200 | V300 |
 | --------------------------------------------------------------------------------------- | -------- | :------------------: | :------------------: |
 |     **Connection Template**                                                                                                                      |
