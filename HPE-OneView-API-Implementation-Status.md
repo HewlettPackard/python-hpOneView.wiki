@@ -220,6 +220,12 @@
 |<sub>/rest/metrics/capability</sub>                                                      | GET      | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/metrics/configuration</sub>                                                   | GET      | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/metrics/configuration</sub>                                                   | PUT      | :white_check_mark:   | :white_check_mark:   |
+|     **Migratable VC Domains**                                                                                                                    |
+|<sub>/rest/migratable-vc-domains</sub>                                                   | GET      | :heavy_minus_sign:   | :o:                  |
+|<sub>/rest/migratable-vc-domains</sub>                                                   | POST     | :white_check_mark:   | :o:                  |
+|<sub>/rest/migratable-vc-domains{id}</sub>                                               | PUT      | :white_check_mark:   | :o:                  |
+|<sub>/rest/migratable-vc-domains{id}</sub>                                               | GET      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/migratable-vc-domains{id}</sub>                                               | DELETE   | :white_check_mark:   | :white_check_mark:   |
 |     **Network Set**                                                                                                                              |
 |<sub>/rest/network-sets</sub>                                                            |GET       | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/network-sets</sub>                                                            | POST     | :white_check_mark:   | :white_check_mark:   |
