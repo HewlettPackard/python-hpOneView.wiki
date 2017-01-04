@@ -28,10 +28,10 @@
 |     **Golden Images**                                                                                            |
 |<sub> /rest/golden-images</sub>                                           | POST(create)     | :white_check_mark: |
 |<sub> /rest/golden-images</sub>                                           | POST(upload)     | :white_check_mark: |
-|<sub> /rest/golden-images{id}</sub>                                       | GET              | :white_check_mark: |
+|<sub> /rest/golden-images</sub>                                           | GET              | :white_check_mark: |
+|<sub> /rest/golden-images/{id}</sub>                                      | GET              | :white_check_mark: |
 |<sub> /rest/golden-images/archive/{id}</sub>                              | GET              | :white_check_mark: |
 |<sub> /rest/golden-images/download/{id}</sub>                             | GET              | :white_check_mark: |
-|<sub> /rest/golden-images/{id}</sub>                                      | GET              | :white_check_mark: |
 |<sub> /rest/golden-images/{id}</sub>                                      | PUT              | :white_check_mark: |
 |<sub> /rest/golden-images/{id}</sub>                                      | DELETE           | :white_check_mark: |
 |     **OS Build Plan**                                                                                            |
