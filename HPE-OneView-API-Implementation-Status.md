@@ -17,6 +17,15 @@
 |<sub>/rest/alerts/{id}	</sub>                                                            |PUT       | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/alerts/{id}	</sub>                                                            |DELETE    | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/alerts/AlertChangeLog/{id}</sub>                                              |DELETE    | :white_check_mark:   | :white_check_mark:   |
+|     **Certificate Authority**                                                                                                                    |
+|<sub>/rest/certificates/ca</sub>                                                         |GET       | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/certificates/ca/crl</sub>                                                     |GET       | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/certificates/ca/{aliasName}</sub>                                             |DELETE    | :white_check_mark:   | :white_check_mark:   |
+|     **Certificates Client RabbitMq**                                                                                                             |
+|<sub>/rest/certificates/client/rabbitmq</sub>                                            |POST      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/certificates/client/rabbitmq/keypair/{aliasName}</sub>                        |GET       | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/certificates/client/rabbitmq/keys/{aliasName}</sub>                           |GET       | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/certificates/client/rabbitmq/{aliasName}</sub>                                |GET       | :white_check_mark:   | :white_check_mark:   |
 |     **Connection Template**                                                                                                                      |
 |<sub>/rest/connection-templates</sub>                                                    |GET       | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/connection-templates/defaultConnectionTemplate</sub>                          |GET       | :white_check_mark:   | :white_check_mark:   |
