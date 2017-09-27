@@ -11,7 +11,7 @@
 | Endpoint                                                                                | Verb     | V200 | V300 |
 | --------------------------------------------------------------------------------------- | -------- | :------------------: | :------------------: |
 |     **Alerts**                                                                                                                                   |
-|<sub>/rest/alerts	</sub>                                                            |GET       | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/alerts	</sub>                                                            |GET       | :white_check_mark:    | :white_check_mark:   |
 |<sub>/rest/alerts	</sub>                                                            |DELETE    | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/alerts/{id}	</sub>                                                            |GET       | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/alerts/{id}	</sub>                                                            |PUT       | :white_check_mark:   | :white_check_mark:   |
