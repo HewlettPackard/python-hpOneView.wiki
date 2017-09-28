@@ -9,9 +9,14 @@
 
 ***Notes***
 
-If an endpoint is marked as implemented in a previous version of the API, it will likely already be working for newer API versions, however in these cases it is important to:
-1. Specify the 'type' of the resource when using an untested API, as it will not get set by default
-2. If an example is not working, verify the [HPE OneView REST API Documentation](http://h17007.www1.hpe.com/docs/enterprise/servers/oneview3.1/cic-api/en/api-docs/current/index.html)  for the API version being used, since the expected attributes for that resource might have changed.
+* If an endpoint is marked as implemented in a previous version of the API, it will likely already be working for newer API versions, however in these cases it is important to:
+  1. Specify the 'type' of the resource when using an untested API, as it will not get set by default
+  2. If an example is not working, verify the [HPE OneView REST API Documentation](http://h17007.www1.hpe.com/docs/enterprise/servers/oneview3.1/cic-api/en/api-docs/current/index.html)  for the API version being used, since the expected attributes for that resource might have changed.
+
+* This list does **not** reflect **all** of the endpoints available for the HPE OneView REST API, it lists the endpoints implemented in the Python SDK and other endpoints that are planned to be integrated into the Python SDK. 
+  If you require an endpoint not implemented:
+  1. The Python SDK is an open source project, and we do accept contributions to make it better and more complete.
+  2. You can also verify if there is an issue open for the endpoint you require, or open one yourself requesting for it to be implemented and specifying your use case. This should help increase its priority.
 
 <br />
 
