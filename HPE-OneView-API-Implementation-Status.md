@@ -24,6 +24,20 @@ If an endpoint is marked as implemented in a previous version of the API, it wil
 |<sub>/rest/alerts/{id}	</sub>                                                            |PUT       | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/alerts/{id}	</sub>                                                            |DELETE    | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/alerts/AlertChangeLog/{id}</sub>                                              |DELETE    | :white_check_mark:   | :white_check_mark:   |
+|     **Appliance Time and Locale Configuration**                                                                                                                                   |
+|<sub>/rest/appliance/configuration/time-locale</sub>                                     |GET       | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/appliance/configuration/time-locale</sub>                                     |POST      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
+|     **Backups**                                                                                                                                   |
+|<sub>/rest/backups</sub>                                                                 |GET       | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/backups</sub>                                                                 |POST      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/backups/archive</sub>                                                         |POST      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/backups/archive/{id}</sub>                                                    |GET       | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/backups/config</sub>                                                          |GET       | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/backups/config</sub>                                                          |PUT       | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/backups/remotearchive/{id}</sub>                                              |PUT       | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/backups/remotearchive/{id}</sub>                                              |DELETE    | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/backups/{id}</sub>                                                            |GET       | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/backups/{id}</sub>                                                            |DELETE    | :white_check_mark:   | :white_check_mark:   |
 |     **Certificate Authority**                                                                                                                    |
 |<sub>/rest/certificates/ca</sub>                                                         |GET       | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/certificates/ca/crl</sub>                                                     |GET       | :white_check_mark:   | :white_check_mark:   |
@@ -84,6 +98,10 @@ If an endpoint is marked as implemented in a previous version of the API, it wil
 |<sub>/rest/ethernet-networks/{id}</sub>                                                  | DELETE   | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/ethernet-networks/{id}/associatedProfiles</sub>                               | GET      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/ethernet-networks/{id}/associatedUplinkGroups</sub>                           | GET      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
+|     **Events**                                                                                                                         |
+|<sub>/rest/events</sub>                                                                  | GET      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/events</sub>                                                                  | POST     | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/events/{id}</sub>                                                             | GET      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
 |     **Fabric**                                                                                                                                   |
 |<sub>/rest/fabrics</sub>                                                                 | GET      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/fabrics/{id}</sub>                                                            | GET      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
@@ -150,7 +168,9 @@ If an endpoint is marked as implemented in a previous version of the API, it wil
 |<sub>/rest/interconnects/{id}</sub>                                                      | PATCH    | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/interconnects/{id}/configuration</sub>                                        | PUT      | :heavy_minus_sign:   | :heavy_minus_sign:   | :white_check_mark:   |
 |<sub>/rest/interconnects/{id}/pluggableModuleInformation</sub>                           | GET      | :heavy_minus_sign:   | :heavy_minus_sign:   | :white_check_mark:   |
+|<sub>/rest/interconnects/{id}/ports</sub>                                                | GET      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/interconnects/{id}/ports</sub>                                                | PUT      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/interconnects/{id}/ports/{portId:.+}</sub>                                    | GET      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/interconnects/{id}/resetportprotection</sub>                                  | PUT      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/interconnects/{id}/statistics</sub>                                           | PUT      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/interconnects/{id}/statistics/{portName:.+}</sub>                             | GET      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
@@ -181,12 +201,13 @@ If an endpoint is marked as implemented in a previous version of the API, it wil
 |<sub>/rest/logical-enclosures/{id}/script</sub>                                          | PUT      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/logical-enclosures/{id}/support-dumps</sub>                                   | POST     | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/logical-enclosures/{id}/updateFromGroup</sub>                                 | PUT      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
-|     **Logical Interconnect**                                                                                                                     |
+|     **Logical Interconnects**                                                                                                                     |
 |<sub>/rest/logical-interconnects</sub>                                                   | GET      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/logical-interconnects/locations/interconnects</sub>                           | POST     | :white_check_mark:   | :heavy_minus_sign:   | :heavy_minus_sign:   |
 |<sub>/rest/logical-interconnects/locations/interconnects</sub>                           | DELETE   | :white_check_mark:   | :heavy_minus_sign:   | :heavy_minus_sign:   |
 |<sub>/rest/logical-interconnects/{id}</sub>                                              | GET      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/logical-interconnects/{id}/compliance</sub>                                   | PUT      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/logical-interconnects/{id}/ethernetSettings</sub>                             | GET      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/logical-interconnects/{id}/ethernetSettings</sub>                             | PUT      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/logical-interconnects/{id}/firmware</sub>                                     | GET      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/logical-interconnects/{id}/firmware</sub>                                     | PUT      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
@@ -227,6 +248,8 @@ If an endpoint is marked as implemented in a previous version of the API, it wil
 |<sub>/rest/logical-switches/{id}</sub>                                                   |PUT       | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/logical-switches/{id}</sub>                                                   |DELETE    | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/logical-switches/{id}/refresh</sub>                                           |PUT       | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
+|     **Login Details**                                                                                                                                                   |
+|<sub>/rest/logindetails</sub>                                                            | GET      |   |   |   |
 |     **Managed SANs**                                                                                                                             |
 |<sub>/rest/fc-sans/managed-sans</sub>                                                    | GET      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/fc-sans/managed-sans/{id}</sub>                                               | GET      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
@@ -236,9 +259,9 @@ If an endpoint is marked as implemented in a previous version of the API, it wil
 |<sub>/rest/fc-sans/managed-sans/{id}/issues</sub>                                        | POST     | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/fc-sans/managed-sans/WWN+</sub>                                               | GET      | :heavy_minus_sign:   | :white_check_mark:   | :heavy_minus_sign:   |
 |     **Metric Streaming**                                                                                                                         |
-|<sub>/rest/metrics/capability</sub>                                                      | GET      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/metrics/configuration</sub>                                                   | GET      | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/metrics/configuration</sub>                                                   | PUT      | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/metrics/capability</sub>                                                      | GET      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/metrics/configuration</sub>                                                   | GET      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/metrics/configuration</sub>                                                   | PUT      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
 |     **Migratable VC Domains**                                                                                                                    |
 |<sub>/rest/migratable-vc-domains</sub>                                                   | GET      | :heavy_minus_sign:   |                      |
 |<sub>/rest/migratable-vc-domains</sub>                                                   | POST     | :white_check_mark:   |                      |
@@ -256,6 +279,16 @@ If an endpoint is marked as implemented in a previous version of the API, it wil
 |     **OS Deployment Plans**                                                                                                                      |
 |<sub>/rest/os-deployment-plans/</sub>                                                    | GET      | :heavy_minus_sign:   | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/os-deployment-plans/{id}</sub>                                                | GET      | :heavy_minus_sign:   | :white_check_mark:   | :white_check_mark:   |
+|     **OS Deployment Servers**                                                                                                                      |
+|<sub>/rest/os-deployment-servers/</sub>                                                  | GET      | :heavy_minus_sign:   | :white_check_mark:   |                      |
+|<sub>/rest/os-deployment-servers/</sub>                                                  | POST     | :heavy_minus_sign:   | :white_check_mark:   |                      |
+|<sub>/rest/os-deployment-servers/image-streamer-appliances/</sub>                        | GET      | :heavy_minus_sign:   | :white_check_mark:   |                      |
+|<sub>/rest/os-deployment-servers/image-streamer-appliances/{id}</sub>                    | GET      | :heavy_minus_sign:   | :white_check_mark:   |                      |
+|<sub>/rest/os-deployment-servers/network</sub>                                           | GET      | :heavy_minus_sign:   | :white_check_mark:   |                      |
+|<sub>/rest/deployment-servers/security-mode/security-compatibility-checker</sub>         | POST     |                      |                      |                       
+|<sub>/rest/os-deployment-servers/{id}/</sub>                                             | GET      | :heavy_minus_sign:   | :white_check_mark:   |                      |
+|<sub>/rest/os-deployment-servers/{id}/</sub>                                             | PUT      | :heavy_minus_sign:   | :white_check_mark:   |                      |
+|<sub>/rest/os-deployment-servers/{id}/</sub>                                             | DELETE   | :heavy_minus_sign:   | :white_check_mark:   |                      |
 |     **Power Device**                                                                                                                             |
 |<sub>/rest/power-devices</sub>                                                           | GET      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/power-devices</sub>                                                           | POST     | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
@@ -279,6 +312,14 @@ If an endpoint is marked as implemented in a previous version of the API, it wil
 |<sub>/rest/racks/{id}</sub>                                                              | PUT      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/racks/{id}</sub>                                                              | DELETE   | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/racks/{id}/deviceTopology</sub>                                               | GET      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
+|     **Restores**                                                                                                                                     |
+|<sub>/rest/restores</sub>                                                                | POST     | :white_check_mark:   | :white_check_mark:   |                      |
+|<sub>/rest/restores</sub>                                                                | POST     | :white_check_mark:   | :white_check_mark:   |                      |
+|<sub>/rest/restores/failures</sub>                                                       | POST     | :white_check_mark:   | :white_check_mark:   |                      |
+|<sub>/rest/restores/{id}</sub>                                                           | POST     | :white_check_mark:   | :white_check_mark:   |                      |
+|     **Roles**                                                                                                                                     |
+|<sub>/rest/roles</sub>                                                                   | GET      |    |    |    |
+|<sub>/rest/roles/{roleName}</sub>                                                        | GET      |    |    |    |
 |     **SAN Managers**                                                                                                                             |
 |<sub>/rest/fc-sans/device-managers</sub>                                                 | GET      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/fc-sans/device-managers/{id}</sub>                                            | GET      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
@@ -407,12 +448,28 @@ If an endpoint is marked as implemented in a previous version of the API, it wil
 |<sub>/rest/storage-volume-templates/{id}</sub>                                           | PUT      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/storage-volume-templates/{id}</sub>                                           | DELETE   | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/storage-volume-templates/{id}/compatible-systems</sub>                        | GET      | :heavy_minus_sign:   | :heavy_minus_sign:   | :white_check_mark:   |
+|     **Users**                                                                                                                                   |
+|<sub>/rest/users</sub>                                                                   | GET      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/users</sub>                                                                   | POST     | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/users</sub>                                                                   | PUT      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/users</sub>                                                                   | DELETE   | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/users/administrator/resetPassword</sub>                                       | PUT      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/users/changePassword</sub>                                                    | POST     | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/users/role/{userName}</sub>                                                   | GET      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/users/roles</sub>                                                             | DELETE   | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/users/roles/users/{role}</sub>                                                | GET      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/users/validateLoginName/{userName}</sub>                                      | POST     | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/users/validateUserName/{fullName}</sub>                                       | POST     | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/users/{userName}</sub>                                                        | GET      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/users/{userName}</sub>                                                        | DELETE   | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/users/{userName}/roles</sub>                                                  | POST     | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
+|<sub>/rest/users/{userName}/roles</sub>                                                  | PUT      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
 |     **Volume**                                                                                                                                   |
 |<sub>/rest/storage-volumes</sub>                                                         | GET      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/storage-volumes</sub>                                                         | POST     | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/storage-volumes/attachable-volumes</sub>                                      | GET      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
-|<sub>/rest/storage-volumes/from-existing</sub>                                           | POST      | :heavy_minus_sign:   | :heavy_minus_sign:   | :white_check_mark:   |
-|<sub>/rest/storage-volumes/from-snapshot</sub>                                           | POST      | :heavy_minus_sign:   | :heavy_minus_sign:   | :white_check_mark:   |
+|<sub>/rest/storage-volumes/from-existing</sub>                                           | POST     | :heavy_minus_sign:   | :heavy_minus_sign:   | :white_check_mark:   |
+|<sub>/rest/storage-volumes/from-snapshot</sub>                                           | POST     | :heavy_minus_sign:   | :heavy_minus_sign:   | :white_check_mark:   |
 |<sub>/rest/storage-volumes/repair</sub>                                                  | GET      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/storage-volumes/repair</sub>                                                  | POST     | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/storage-volumes/{id}</sub>                                                    | GET      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
@@ -451,3 +508,5 @@ If an endpoint is marked as implemented in a previous version of the API, it wil
 |<sub>/rest/uplink-sets/{id}</sub>                                                        | GET      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/uplink-sets/{id}</sub>                                                        | PUT      | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
 |<sub>/rest/uplink-sets/{id}</sub>                                                        | DELETE   | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
+|     **Version**                                                                                                                         |
+|<sub>/rest/version</sub>                                                                 | GET      |                      |                      |                      |
