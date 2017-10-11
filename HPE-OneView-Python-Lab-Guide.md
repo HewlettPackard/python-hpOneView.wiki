@@ -2,6 +2,12 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
+❗️ **NOTE:**
+This 'HPE OneView Python LAB' document is outdated and may contain mentions to deprecated or removed scripts. 
+Any *specific* information in it *should* be taken with a grain of salt.
+In case of divergences or doubts, verify the [README](https://github.com/HewlettPackard/python-hpOneView/blob/master/README.md) for setup instructions, and the [examples folder](https://github.com/HewlettPackard/python-hpOneView/tree/master/examples) for examples on how to run each and every resource available to the SDK. 
+
+
 - [﻿HPE OneView Python LAB](#hpe-oneview-python-lab)
   - [Objectives](#objectives)
   - [Description](#description)
